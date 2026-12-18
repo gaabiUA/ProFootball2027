@@ -1,0 +1,1284 @@
+1 : Etienne Cathala, le Aillier Droit Français(['Libre', 'FC Bayern München', 'Liverpool', 'Retraite']), Stats carrière : 
+ - 2 Balon D'Or, 0 Golden Boy, 4 Team Of The Year, 0 Soulier d'Or Mondiale, 2 UEFA Man of the Year, 
+ - Stats : 246 Buts, 196 Passes Décisives, 13 Cartons Jaunes, 13 Cartons Rouges 
+ - 250 Millions d'Euro au moment de sa Retraite 
+ - Prime : 388 Millions d'Euro à 30 ans au Liverpool 
+ - Trophées : 40 (1 Coupes du Monde + 8 Champions League + 0 Euro + 2 Nations Leagues + 0 Europa League + 0 Europa Conference League + 9 Championnats + 9 Coupes Nationales + 7 UEFA Super Cup + 4 Super Coupes Nationales ) 
+2 : Lamine Yamal, le Aillier Droit Espagnol(['FC Barcelona', 'Liverpool', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 3 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 305 Buts, 227 Passes Décisives, 18 Cartons Jaunes, 0 Cartons Rouges 
+ - 212 Millions d'Euro au moment de sa Retraite 
+ - Prime : 314 Millions d'Euro à 34 ans au Liverpool 
+ - Trophées : 41 (0 Coupes du Monde + 7 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 12 Championnats + 9 Coupes Nationales + 8 UEFA Super Cup + 5 Super Coupes Nationales ) 
+3 : Jude Bellingham, le Milieux Offensif Anglais(['Real Madrid', 'Liverpool', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 3 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 171 Buts, 156 Passes Décisives, 19 Cartons Jaunes, 8 Cartons Rouges 
+ - 98 Millions d'Euro au moment de sa Retraite 
+ - Prime : 241 Millions d'Euro à 29 ans au Real Madrid 
+ - Trophées : 36 (0 Coupes du Monde + 7 Champions League + 1 Euro + 2 Nations Leagues + 0 Europa League + 0 Europa Conference League + 7 Championnats + 7 Coupes Nationales + 8 UEFA Super Cup + 4 Super Coupes Nationales ) 
+4 : Aleksandar Pavlovic, le Milieux Défensif Allemand(['FC Bayern München', 'Arsenal', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 3 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 53 Buts, 36 Passes Décisives, 70 % de Tacles Réussis, 68 Cartons Jaunes, 18 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 94 Millions d'Euro à 29 ans au FC Bayern München 
+ - Trophées : 10 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 5 Championnats + 1 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales ) 
+5 : Michael Harris, le Défenseur Centrale Anglais(['Como', 'Metalist 1925 Kharkiv', 'FC Lausanne-Sport', 'Viktoria Plzen']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 3 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 28 Buts, 6 Passes Décisives, 71 % de Tacles Réussis, 55 Cartons Jaunes, 26 Cartons Rouges 
+ - 34 Millions d'Euro à 27 
+ - Prime : 34 Millions d'Euro à 27 ans au Viktoria Plzen 
+ - Trophées : 9 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 1 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 1 UEFA Super Cup + 1 Super Coupes Nationales ) 
+6 : Maxime Gibeaud, le Aillier Gauche Français(['Libre', 'FC Bayern München', 'Liverpool', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 243 Buts, 175 Passes Décisives, 16 Cartons Jaunes, 10 Cartons Rouges 
+ - 149 Millions d'Euro au moment de sa Retraite 
+ - Prime : 354 Millions d'Euro à 25 ans au FC Bayern München 
+ - Trophées : 28 (1 Coupes du Monde + 4 Champions League + 0 Euro + 2 Nations Leagues + 0 Europa League + 0 Europa Conference League + 8 Championnats + 6 Coupes Nationales + 4 UEFA Super Cup + 3 Super Coupes Nationales ) 
+7 : Vinicius Junior, le Aillier Gauche Brésilien(['Real Madrid', 'FC Barcelona', 'Liverpool', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 233 Buts, 180 Passes Décisives, 9 Cartons Jaunes, 8 Cartons Rouges 
+ - 146 Millions d'Euro au moment de sa Retraite 
+ - Prime : 276 Millions d'Euro à 31 ans au FC Barcelona 
+ - Trophées : 25 (0 Coupes du Monde + 5 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 8 Championnats + 7 Coupes Nationales + 3 UEFA Super Cup + 2 Super Coupes Nationales ) 
+8 : Florian Wirtz, le Milieux Offensif Allemand(['Bayer 04 Leverkusen', 'Liverpool', 'FC Barcelona', 'Roma', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 97 Buts, 96 Passes Décisives, 30 Cartons Jaunes, 11 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 188 Millions d'Euro à 28 ans au Liverpool 
+ - Trophées : 33 (0 Coupes du Monde + 7 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 10 Championnats + 6 Coupes Nationales + 9 UEFA Super Cup + 1 Super Coupes Nationales ) 
+9 : Aurélien Tchouaméni, le Milieux Défensif Français(['Real Madrid', 'Juventus', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 39 Buts, 20 Passes Décisives, 58 % de Tacles Réussis, 54 Cartons Jaunes, 18 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 92 Millions d'Euro à 29 ans au Real Madrid 
+ - Trophées : 15 (1 Coupes du Monde + 2 Champions League + 0 Euro + 2 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 3 Coupes Nationales + 2 UEFA Super Cup + 2 Super Coupes Nationales ) 
+10 : Ali Al-Khalil, le Buteur Iraquien(['AS Monaco', 'AC Horsens', 'FC Barcelona']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 200 Buts, 47 Passes Décisives, 22 Cartons Jaunes, 5 Cartons Rouges 
+ - 82 Millions d'Euro à 29 
+ - Prime : 82 Millions d'Euro à 29 ans au FC Barcelona 
+ - Trophées : 10 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Asie des Nations + 0 Europa League + 0 Europa Conference League + 6 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+11 : Alejandro Hernández, le Milieux Défensif Mexicain(['Real Sociedad', 'Brescia', 'Rangers FC', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 60 Buts, 24 Passes Décisives, 48 % de Tacles Réussis, 95 Cartons Jaunes, 39 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 82 Millions d'Euro à 28 ans au Brescia 
+ - Trophées : 15 (0 Coupes du Monde + 0 Champions League + 1 Copa America + 2 Europa League + 1 Europa Conference League + 7 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+12 : Fermin Lopez, le Milieux Offensif Espagnol(['FC Barcelona', 'Spezia', 'Anderlecht Réserve', 'FC CSKA 1948 Sofia II', 'SC Mika Yerevan', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 69 Buts, 79 Passes Décisives, 33 Cartons Jaunes, 8 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 80 Millions d'Euro à 29 ans au FC Barcelona 
+ - Trophées : 14 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 6 Championnats + 3 Coupes Nationales + 1 UEFA Super Cup + 3 Super Coupes Nationales ) 
+13 : Jonas Urbig, le Gardien Allemand(['FC Bayern München', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 2 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 10 Buts, 29 Passes Décisives, 170 Clean Sheet, 47 Cartons Jaunes, 18 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 71 Millions d'Euro à 34 ans au FC Bayern München 
+ - Trophées : 10 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 5 Championnats + 1 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales ) 
+14 : Wilfried Singo, le Défenseur Centrale Ivoirien(['AS Monaco', 'Bayer 04 Leverkusen', 'Sporting CP', 'Liverpool', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 42 Buts, 23 Passes Décisives, 59 % de Tacles Réussis, 83 Cartons Jaunes, 36 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 67 Millions d'Euro à 29 ans au Liverpool 
+ - Trophées : 26 (0 Coupes du Monde + 5 Champions League + 0 Coupe d'Afrique des Nations + 1 Europa League + 0 Europa Conference League + 6 Championnats + 7 Coupes Nationales + 5 UEFA Super Cup + 2 Super Coupes Nationales ) 
+15 : Giovanni Ricci, le Aillier Droit Italien(['Lazio', 'CD Leganés']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 116 Buts, 81 Passes Décisives, 19 Cartons Jaunes, 12 Cartons Rouges 
+ - 1 Millions d'Euro à 38 
+ - Prime : 66 Millions d'Euro à 28 ans au Lazio 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+16 : Nouhoum Diallo, le Latéral Gauche Malien(['VfB Stuttgart']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 28 Buts, 74 Passes Décisives, 33 % de Tacles Réussis, 58 Cartons Jaunes, 14 Cartons Rouges 
+ - 62 Millions d'Euro à 29 
+ - Prime : 62 Millions d'Euro à 29 ans au VfB Stuttgart 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 4 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+17 : Helmut Fischer, le Défenseur Centrale Allemand(['Roma', 'RC Deportivo de la Coruna', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 47 Buts, 17 Passes Décisives, 69 % de Tacles Réussis, 104 Cartons Jaunes, 37 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 56 Millions d'Euro à 29 ans au Roma 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+18 : Antoine David, le Latéral Gauche Français(['Paris Saint-Germain']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 13 Buts, 38 Passes Décisives, 24 % de Tacles Réussis, 71 Cartons Jaunes, 24 Cartons Rouges 
+ - 3 Millions d'Euro à 32 
+ - Prime : 49 Millions d'Euro à 25 ans au Paris Saint-Germain 
+ - Trophées : 1 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+19 : Henrik Haugen, le Gardien Norvégien(['Spezia', 'Paris FC']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 2 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 10 Buts, 23 Passes Décisives, 127 Clean Sheet, 62 Cartons Jaunes, 23 Cartons Rouges 
+ - 1 Millions d'Euro à 38 
+ - Prime : 48 Millions d'Euro à 34 ans au Spezia 
+ - Trophées : 10 (1 Coupes du Monde + 0 Champions League + 2 Euro + 3 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+20 : Alessio Marcaccini, le Gardien Italien(['Roma', 'Manchester United', 'Millwall FC', 'VfB Stuttgart', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 2 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 9 Buts, 36 Passes Décisives, 191 Clean Sheet, 89 Cartons Jaunes, 32 Cartons Rouges 
+ - 9 Millions d'Euro au moment de sa Retraite 
+ - Prime : 43 Millions d'Euro à 34 ans au VfB Stuttgart 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+21 : Alfonso Montero, le Défenseur Centrale Uruguayen(['Juventus', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 36 Buts, 14 Passes Décisives, 54 % de Tacles Réussis, 116 Cartons Jaunes, 42 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 43 Millions d'Euro à 29 ans au Juventus 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 4 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+22 : Vaiana Paewak, le Défenseur Centrale Néocalédonien(['Paris FC']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 21 Buts, 9 Passes Décisives, 61 % de Tacles Réussis, 43 Cartons Jaunes, 15 Cartons Rouges 
+ - 30 Millions d'Euro à 24 
+ - Prime : 41 Millions d'Euro à 21 ans au Paris FC 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Océanie + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+23 : Sacha Boey, le Latéral Droit Français(['FC Bayern München', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 17 Buts, 44 Passes Décisives, 19 % de Tacles Réussis, 102 Cartons Jaunes, 31 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 39 Millions d'Euro à 30 ans au FC Bayern München 
+ - Trophées : 10 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 5 Championnats + 1 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales ) 
+24 : Isaac Mabaya, le Latéral Droit Zimbabwéen(['Liverpool', 'Fiorentina', 'Kauno Žalgiris B', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 24 Buts, 67 Passes Décisives, 40 % de Tacles Réussis, 119 Cartons Jaunes, 39 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 38 Millions d'Euro à 29 ans au Liverpool 
+ - Trophées : 47 (0 Coupes du Monde + 9 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 11 Championnats + 12 Coupes Nationales + 9 UEFA Super Cup + 6 Super Coupes Nationales ) 
+25 : Samba Kane, le Aillier Gauche Sénégalais(['Liverpool']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 2 Balon D'Or Africain 
+ - Stats : 95 Buts, 55 Passes Décisives, 31 Cartons Jaunes, 7 Cartons Rouges 
+ - 1 Millions d'Euro à 37 
+ - Prime : 37 Millions d'Euro à 29 ans au Liverpool 
+ - Trophées : 34 (0 Coupes du Monde + 8 Champions League + 1 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 7 Championnats + 8 Coupes Nationales + 7 UEFA Super Cup + 3 Super Coupes Nationales ) 
+26 : Harrison Ashby, le Latéral Droit Écossais(['Newcastle United', 'Atlético Madrid', 'NSÍ Runavík II', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 27 Buts, 65 Passes Décisives, 17 % de Tacles Réussis, 102 Cartons Jaunes, 24 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 37 Millions d'Euro à 32 ans au Atlético Madrid 
+ - Trophées : 10 (0 Coupes du Monde + 0 Champions League + 0 Euro + 1 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+27 : Ricardo Morris, le Latéral Droit Jamaïcain(['FC Barcelona']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 8 Buts, 18 Passes Décisives, 37 % de Tacles Réussis, 20 Cartons Jaunes, 5 Cartons Rouges 
+ - 33 Millions d'Euro à 22 
+ - Prime : 33 Millions d'Euro à 22 ans au FC Barcelona 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+28 : Tomislav Knežević, le Milieux Offensif Colombien(['FC Barcelona']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 17 Buts, 19 Passes Décisives, 14 Cartons Jaunes, 4 Cartons Rouges 
+ - 32 Millions d'Euro à 25 
+ - Prime : 32 Millions d'Euro à 25 ans au FC Barcelona 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 5 Championnats + 1 Coupes Nationales + 1 UEFA Super Cup + 1 Super Coupes Nationales ) 
+29 : Rio Ngumoha, le Aillier Gauche Anglais(['Liverpool']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 118 Buts, 77 Passes Décisives, 43 Cartons Jaunes, 7 Cartons Rouges 
+ - 1 Millions d'Euro à 39 
+ - Prime : 30 Millions d'Euro à 27 ans au Liverpool 
+ - Trophées : 48 (0 Coupes du Monde + 10 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 11 Championnats + 13 Coupes Nationales + 9 UEFA Super Cup + 5 Super Coupes Nationales ) 
+30 : Sergio Rodriguez, le Latéral Gauche Espagnol(['FC Barcelona']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 7 Buts, 12 Passes Décisives, 44 % de Tacles Réussis, 24 Cartons Jaunes, 7 Cartons Rouges 
+ - 9 Millions d'Euro à 26 
+ - Prime : 18 Millions d'Euro à 21 ans au FC Barcelona 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 4 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+31 : Luis Hernandez, le Défenseur Centrale Espagnol(['FC Barcelona']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 7 Buts, 2 Passes Décisives, 55 % de Tacles Réussis, 24 Cartons Jaunes, 10 Cartons Rouges 
+ - 16 Millions d'Euro à 24 
+ - Prime : 16 Millions d'Euro à 24 ans au FC Barcelona 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+32 : Mark Wilson, le Défenseur Centrale Anglais(['FC Bayern München']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 19 Buts, 7 Passes Décisives, 51 % de Tacles Réussis, 103 Cartons Jaunes, 39 Cartons Rouges 
+ - 1 Millions d'Euro à 36 
+ - Prime : 14 Millions d'Euro à 22 ans au FC Bayern München 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+33 : Vitaly Janelt , le Milieux Défensif Allemand(['Brentford', 'Sheffield United', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 29 Buts, 17 Passes Décisives, 60 % de Tacles Réussis, 92 Cartons Jaunes, 31 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 13 Millions d'Euro à 38 ans au Sheffield United 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+34 : Kylian Mbappe, le Buteur Français(['Real Madrid', 'FC Bayern München', 'Liverpool', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 305 Buts, 77 Passes Décisives, 12 Cartons Jaunes, 3 Cartons Rouges 
+ - 65 Millions d'Euro au moment de sa Retraite 
+ - Prime : 211 Millions d'Euro à 29 ans au FC Bayern München 
+ - Trophées : 25 (1 Coupes du Monde + 6 Champions League + 0 Euro + 2 Nations Leagues + 0 Europa League + 0 Europa Conference League + 6 Championnats + 4 Coupes Nationales + 4 UEFA Super Cup + 2 Super Coupes Nationales ) 
+35 : Jamal Musiala, le Milieux Offensif Allemand(['FC Bayern München', 'Sheffield United', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 94 Buts, 100 Passes Décisives, 28 Cartons Jaunes, 9 Cartons Rouges 
+ - 17 Millions d'Euro au moment de sa Retraite 
+ - Prime : 179 Millions d'Euro à 30 ans au FC Bayern München 
+ - Trophées : 13 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 6 Championnats + 1 Coupes Nationales + 1 UEFA Super Cup + 4 Super Coupes Nationales ) 
+36 : Phil Foden, le Aillier Droit Anglais(['Manchester City', 'Atlético Madrid', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 143 Buts, 99 Passes Décisives, 17 Cartons Jaunes, 9 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 161 Millions d'Euro à 30 ans au Manchester City 
+ - Trophées : 15 (0 Coupes du Monde + 0 Champions League + 1 Euro + 2 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales ) 
+37 : Federico Valverde, le Milieux Uruguayen(['Real Madrid', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 55 Buts, 60 Passes Décisives, 697 Passes Clés, 33 Cartons Jaunes, 13 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 145 Millions d'Euro à 28 ans au Real Madrid 
+ - Trophées : 11 (0 Coupes du Monde + 2 Champions League + 0 Copa America + 0 Europa League + 1 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 2 Super Coupes Nationales ) 
+38 : Julian Alvarez, le Buteur Argentin(['Atlético Madrid', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 236 Buts, 55 Passes Décisives, 19 Cartons Jaunes, 5 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 145 Millions d'Euro à 31 ans au Atlético Madrid 
+ - Trophées : 11 (2 Coupes du Monde + 0 Champions League + 2 Copa America + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+39 : Warren Zaïre-Emery, le Milieux Français(['Paris Saint-Germain', 'FC Bayern München', 'FC Barcelona', 'NK Olimpija Ljubljana', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 75 Buts, 81 Passes Décisives, 900 Passes Clés, 43 Cartons Jaunes, 10 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 122 Millions d'Euro à 29 ans au FC Bayern München 
+ - Trophées : 23 (1 Coupes du Monde + 1 Champions League + 0 Euro + 2 Nations Leagues + 0 Europa League + 1 Europa Conference League + 11 Championnats + 1 Coupes Nationales + 4 UEFA Super Cup + 2 Super Coupes Nationales ) 
+40 : Joao Neves, le Milieux Défensif Portugais(['Paris Saint-Germain', 'Borussia Mönchengladbach', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 71 Buts, 35 Passes Décisives, 53 % de Tacles Réussis, 68 Cartons Jaunes, 25 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 119 Millions d'Euro à 29 ans au Paris Saint-Germain 
+ - Trophées : 10 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 7 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales ) 
+41 : Kobbie Mainoo, le Milieux Anglais(['Manchester United', 'Lazio', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 68 Buts, 63 Passes Décisives, 840 Passes Clés, 53 Cartons Jaunes, 12 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 118 Millions d'Euro à 28 ans au Lazio 
+ - Trophées : 10 (0 Coupes du Monde + 0 Champions League + 1 Euro + 2 Nations Leagues + 1 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+42 : Cody Gakpo, le Aillier Gauche Néerlandais(['Liverpool', 'Napredak Kruševac', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 123 Buts, 86 Passes Décisives, 22 Cartons Jaunes, 7 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 117 Millions d'Euro à 29 ans au Liverpool 
+ - Trophées : 29 (0 Coupes du Monde + 6 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 8 Championnats + 7 Coupes Nationales + 5 UEFA Super Cup + 3 Super Coupes Nationales ) 
+43 : Omar Marmoush, le Buteur Égyptien(['Manchester City', 'Paphos FC', 'Olympiakos', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 183 Buts, 44 Passes Décisives, 31 Cartons Jaunes, 10 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 116 Millions d'Euro à 29 ans au Manchester City 
+ - Trophées : 15 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 8 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+44 : Milos Kerkez, le Latéral Gauche Hongrois(['AFC Bournemouth', 'FC Barcelona', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 34 Buts, 96 Passes Décisives, 58 % de Tacles Réussis, 67 Cartons Jaunes, 21 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 108 Millions d'Euro à 27 ans au FC Barcelona 
+ - Trophées : 19 (0 Coupes du Monde + 3 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 8 Championnats + 3 Coupes Nationales + 3 UEFA Super Cup + 2 Super Coupes Nationales ) 
+45 : Arda Güller, le Aillier Droit Turque(['Real Madrid', 'Libre', 'Real Madrid', 'Fiorentina', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 153 Buts, 116 Passes Décisives, 17 Cartons Jaunes, 12 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 107 Millions d'Euro à 27 ans au Real Madrid 
+ - Trophées : 13 (0 Coupes du Monde + 2 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 1 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 1 UEFA Super Cup + 4 Super Coupes Nationales ) 
+46 : João Pedro, le Buteur Brésilien(['Brighton & Hove Albion', 'SC Freiburg', 'Sheffield United', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 273 Buts, 77 Passes Décisives, 26 Cartons Jaunes, 18 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 103 Millions d'Euro à 29 ans au SC Freiburg 
+ - Trophées : 13 (0 Coupes du Monde + 1 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 4 Championnats + 2 Coupes Nationales + 1 UEFA Super Cup + 5 Super Coupes Nationales ) 
+47 : Raphinha, le Aillier Gauche Brésilien(['FC Barcelona', 'Atalanta', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 72 Buts, 50 Passes Décisives, 12 Cartons Jaunes, 5 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 102 Millions d'Euro à 29 ans au FC Barcelona 
+ - Trophées : 11 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 1 Europa League + 0 Europa Conference League + 5 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+48 : Michael Olise, le Aillier Droit Français(['FC Bayern München', 'SC Freiburg', 'Manchester City', 'Libre', 'Juventus', 'VfB Stuttgart', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 175 Buts, 113 Passes Décisives, 26 Cartons Jaunes, 11 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 101 Millions d'Euro à 34 ans au VfB Stuttgart 
+ - Trophées : 17 (1 Coupes du Monde + 0 Champions League + 0 Euro + 2 Nations Leagues + 0 Europa League + 0 Europa Conference League + 7 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales ) 
+49 : Gianluigi Donnarumma, le Gardien Italien(['Paris Saint-Germain', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 8 Buts, 27 Passes Décisives, 157 Clean Sheet, 23 Cartons Jaunes, 9 Cartons Rouges 
+ - 54 Millions d'Euro au moment de sa Retraite 
+ - Prime : 100 Millions d'Euro à 35 ans au Paris Saint-Germain 
+ - Trophées : 9 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 6 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales ) 
+50 : Maghnes Akliouche, le Aillier Droit Français(['AS Monaco', 'Atlético Madrid', 'Stoke City', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 134 Buts, 86 Passes Décisives, 20 Cartons Jaunes, 7 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 92 Millions d'Euro à 29 ans au AS Monaco 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+51 : Mohammad Shahriari, le Buteur Iranien(['Radnik Bijeljina', 'Millwall FC']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 230 Buts, 63 Passes Décisives, 13 Cartons Jaunes, 1 Cartons Rouges 
+ - 76 Millions d'Euro à 31 
+ - Prime : 91 Millions d'Euro à 29 ans au Millwall FC 
+ - Trophées : 22 (0 Coupes du Monde + 1 Champions League + 0 Coupe d'Asie des Nations + 0 Europa League + 0 Europa Conference League + 7 Championnats + 8 Coupes Nationales + 1 UEFA Super Cup + 5 Super Coupes Nationales ) 
+52 : Eduardo Camavinga, le Milieux Français(['Real Madrid', 'Red Star FC', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 32 Buts, 41 Passes Décisives, 581 Passes Clés, 67 Cartons Jaunes, 15 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 91 Millions d'Euro à 25 ans au Real Madrid 
+ - Trophées : 14 (1 Coupes du Monde + 2 Champions League + 0 Euro + 2 Nations Leagues + 0 Europa League + 1 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 2 Super Coupes Nationales ) 
+53 : Radoslaw Majecki, le Gardien Polonais(['AS Monaco', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 15 Buts, 34 Passes Décisives, 156 Clean Sheet, 37 Cartons Jaunes, 17 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 88 Millions d'Euro à 33 ans au AS Monaco 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+54 : Aksel Olsen, le Milieux Norvégien(['Newcastle United', 'Bologna', 'TSG 1899 Hoffenheim']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 53 Buts, 54 Passes Décisives, 717 Passes Clés, 54 Cartons Jaunes, 11 Cartons Rouges 
+ - 15 Millions d'Euro à 33 
+ - Prime : 87 Millions d'Euro à 29 ans au TSG 1899 Hoffenheim 
+ - Trophées : 14 (1 Coupes du Monde + 0 Champions League + 2 Euro + 3 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+55 : Gavi, le Milieux Espagnol(['FC Barcelona', 'Newcastle United', 'FK Obolon Kiev', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 62 Buts, 62 Passes Décisives, 818 Passes Clés, 68 Cartons Jaunes, 8 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 87 Millions d'Euro à 29 ans au Newcastle United 
+ - Trophées : 14 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 6 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+56 : Murillo, le Défenseur Centrale Brésilien(['Nottingham Forest', 'Manchester City', 'Paniónios GSS', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 55 Buts, 27 Passes Décisives, 62 % de Tacles Réussis, 92 Cartons Jaunes, 36 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 85 Millions d'Euro à 30 ans au Manchester City 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+57 : Mateusz Szymański, le Gardien Polonais(['Bologna', 'Libre', 'Borussia Mönchengladbach']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 24 Buts, 32 Passes Décisives, 176 Clean Sheet, 65 Cartons Jaunes, 23 Cartons Rouges 
+ - 22 Millions d'Euro à 40 
+ - Prime : 84 Millions d'Euro à 31 ans au Bologna 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 1 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+58 : Karim Adeyemi, le Aillier Droit Allemand(['Borussia Dortmund', 'FC Barcelona', 'Paphos FC', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 130 Buts, 102 Passes Décisives, 25 Cartons Jaunes, 15 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 83 Millions d'Euro à 29 ans au FC Barcelona 
+ - Trophées : 19 (0 Coupes du Monde + 2 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 1 Europa Conference League + 7 Championnats + 5 Coupes Nationales + 1 UEFA Super Cup + 3 Super Coupes Nationales ) 
+59 : Jules Koundé, le Latéral Droit Français(['FC Barcelona', 'Juventus', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 19 Buts, 48 Passes Décisives, 39 % de Tacles Réussis, 49 Cartons Jaunes, 16 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 83 Millions d'Euro à 29 ans au FC Barcelona 
+ - Trophées : 21 (1 Coupes du Monde + 1 Champions League + 0 Euro + 2 Nations Leagues + 0 Europa League + 0 Europa Conference League + 8 Championnats + 4 Coupes Nationales + 1 UEFA Super Cup + 4 Super Coupes Nationales ) 
+60 : Achraf Hakimi, le Latéral Droit Marocain(['Paris Saint-Germain', 'Libre', 'Athletic Club', 'Villareal CF', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 17 Buts, 40 Passes Décisives, 49 % de Tacles Réussis, 46 Cartons Jaunes, 14 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 83 Millions d'Euro à 29 ans au Paris Saint-Germain 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 4 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales ) 
+61 : Lovro Pavlović, le Aillier Droit Colombien(['Atalanta', 'FC Barcelona', 'FC Zürich']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 168 Buts, 118 Passes Décisives, 22 Cartons Jaunes, 2 Cartons Rouges 
+ - 1 Millions d'Euro à 37 
+ - Prime : 82 Millions d'Euro à 29 ans au Atalanta 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 1 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+62 : Rayan Cherki, le Aillier Droit Français(['Manchester City', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 145 Buts, 97 Passes Décisives, 30 Cartons Jaunes, 8 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 79 Millions d'Euro à 27 ans au Manchester City 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+63 : Abdullah Al Suwaidi, le Buteur Qatari(['Millwall FC']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 196 Buts, 49 Passes Décisives, 23 Cartons Jaunes, 11 Cartons Rouges 
+ - 51 Millions d'Euro à 32 
+ - Prime : 78 Millions d'Euro à 29 ans au Millwall FC 
+ - Trophées : 21 (0 Coupes du Monde + 1 Champions League + 2 Coupe d'Asie des Nations + 0 Europa League + 0 Europa Conference League + 5 Championnats + 7 Coupes Nationales + 1 UEFA Super Cup + 5 Super Coupes Nationales ) 
+64 : Charles Thomas, le Défenseur Centrale Anglais(['Aston Villa', 'APO Levadiakos', 'Blackpool FC', 'FC Barcelona', 'Lazio']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 53 Buts, 18 Passes Décisives, 80 % de Tacles Réussis, 76 Cartons Jaunes, 37 Cartons Rouges 
+ - 60 Millions d'Euro à 33 
+ - Prime : 78 Millions d'Euro à 30 ans au Lazio 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 1 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+65 : Alexander Schneider, le Milieux Autrichien(['Lillestrom SK', 'Fiorentina']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 30 Buts, 34 Passes Décisives, 404 Passes Clés, 17 Cartons Jaunes, 2 Cartons Rouges 
+ - 55 Millions d'Euro à 27 
+ - Prime : 76 Millions d'Euro à 25 ans au Fiorentina 
+ - Trophées : 9 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+66 : Mohamed Kouyaté, le Latéral Gauche Guinéen(['SC Freiburg', 'Villareal CF']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 35 Buts, 72 Passes Décisives, 50 % de Tacles Réussis, 45 Cartons Jaunes, 16 Cartons Rouges 
+ - 74 Millions d'Euro à 29 
+ - Prime : 74 Millions d'Euro à 29 ans au Villareal CF 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+67 : Uwe Becker, le Milieux Allemand(['RC Deportivo de la Coruna']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 52 Buts, 61 Passes Décisives, 744 Passes Clés, 47 Cartons Jaunes, 7 Cartons Rouges 
+ - 36 Millions d'Euro à 33 
+ - Prime : 74 Millions d'Euro à 29 ans au RC Deportivo de la Coruna 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 1 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+68 : Bryan Mbeumo, le Aillier Droit Camerounais(['Brentford', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 84 Buts, 41 Passes Décisives, 27 Cartons Jaunes, 8 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 74 Millions d'Euro à 28 ans au Brentford 
+ - Trophées : 1 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 1 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+69 : Brahim Diaz, le Aillier Droit Marocain(['Real Madrid', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 99 Buts, 71 Passes Décisives, 24 Cartons Jaunes, 8 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 74 Millions d'Euro à 29 ans au Real Madrid 
+ - Trophées : 11 (0 Coupes du Monde + 2 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 1 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 2 Super Coupes Nationales ) 
+70 : Helmut Koch, le Buteur Allemand(['West Ham United', 'FC Barcelona', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 199 Buts, 41 Passes Décisives, 22 Cartons Jaunes, 12 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 71 Millions d'Euro à 29 ans au FC Barcelona 
+ - Trophées : 12 (0 Coupes du Monde + 2 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 5 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 1 Super Coupes Nationales ) 
+71 : Jack Porter, le Gardien Anglais(['Arsenal', 'Southampton', 'Newcastle United', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 11 Buts, 44 Passes Décisives, 227 Clean Sheet, 76 Cartons Jaunes, 34 Cartons Rouges 
+ - 23 Millions d'Euro au moment de sa Retraite 
+ - Prime : 69 Millions d'Euro à 29 ans au Arsenal 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Euro + 1 Nations Leagues + 1 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+72 : Jurrien Timber, le Latéral Droit Néerlandais(['Arsenal', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 19 Buts, 50 Passes Décisives, 33 % de Tacles Réussis, 76 Cartons Jaunes, 21 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 69 Millions d'Euro à 30 ans au Arsenal 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+73 : Georges David, le Aillier Gauche Français(['Wrexham AFC', 'TSG 1899 Hoffenheim', 'Olympiakos']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 78 Buts, 46 Passes Décisives, 9 Cartons Jaunes, 1 Cartons Rouges 
+ - 68 Millions d'Euro à 24 
+ - Prime : 68 Millions d'Euro à 24 ans au Olympiakos 
+ - Trophées : 1 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+74 : Philipp Weber, le Milieux Offensif Autrichien(['Royal Antwerp FC', 'Fiorentina', 'FC Zürich']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 58 Buts, 57 Passes Décisives, 13 Cartons Jaunes, 2 Cartons Rouges 
+ - 52 Millions d'Euro à 29 
+ - Prime : 68 Millions d'Euro à 27 ans au Fiorentina 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+75 : Harvey Elliott, le Milieux Offensif Anglais(['Liverpool', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 61 Buts, 59 Passes Décisives, 29 Cartons Jaunes, 9 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 68 Millions d'Euro à 29 ans au Liverpool 
+ - Trophées : 33 (0 Coupes du Monde + 7 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 9 Championnats + 8 Coupes Nationales + 6 UEFA Super Cup + 3 Super Coupes Nationales ) 
+76 : Dean Huijsen, le Défenseur Centrale Espagnol(['Real Madrid', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 39 Buts, 17 Passes Décisives, 56 % de Tacles Réussis, 123 Cartons Jaunes, 57 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 67 Millions d'Euro à 27 ans au Real Madrid 
+ - Trophées : 11 (0 Coupes du Monde + 2 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 1 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 2 Super Coupes Nationales ) 
+77 : Narek Hakobyan, le Latéral Gauche Arménien(['Juventus', 'Fiorentina', 'FK Astana']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 27 Buts, 64 Passes Décisives, 27 % de Tacles Réussis, 62 Cartons Jaunes, 21 Cartons Rouges 
+ - 1 Millions d'Euro à 32 
+ - Prime : 66 Millions d'Euro à 28 ans au Juventus 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 1 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+78 : Uwe Koch, le Milieux Allemand(['Galatasaray SK', '1. FC Kaiserslautern', 'RC Deportivo de la Coruna']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 49 Buts, 51 Passes Décisives, 618 Passes Clés, 52 Cartons Jaunes, 11 Cartons Rouges 
+ - 21 Millions d'Euro à 34 
+ - Prime : 65 Millions d'Euro à 25 ans au 1. FC Kaiserslautern 
+ - Trophées : 10 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 4 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+79 : Bassam Salameh, le Milieux Offensif Syriens(['Ferencváros TC', 'FC Lausanne-Sport']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 72 Buts, 68 Passes Décisives, 15 Cartons Jaunes, 6 Cartons Rouges 
+ - 57 Millions d'Euro à 24 
+ - Prime : 65 Millions d'Euro à 22 ans au FC Lausanne-Sport 
+ - Trophées : 12 (0 Coupes du Monde + 1 Champions League + 0 Coupe d'Asie des Nations + 1 Europa League + 1 Europa Conference League + 5 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 0 Super Coupes Nationales ) 
+80 : José Almeida, le Défenseur Centrale Cap-Verdien(['Cosenza', '1. FC Kaiserslautern', 'VfB Stuttgart']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 37 Buts, 11 Passes Décisives, 86 % de Tacles Réussis, 41 Cartons Jaunes, 14 Cartons Rouges 
+ - 64 Millions d'Euro à 28 
+ - Prime : 64 Millions d'Euro à 28 ans au VfB Stuttgart 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+81 : Sainey Sanyang, le Défenseur Centrale Gambien(['Paris FC', 'Sheffield United', 'Borussia Mönchengladbach', 'FC Lausanne-Sport']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 27 Buts, 10 Passes Décisives, 78 % de Tacles Réussis, 40 Cartons Jaunes, 16 Cartons Rouges 
+ - 63 Millions d'Euro à 26 
+ - Prime : 63 Millions d'Euro à 26 ans au FC Lausanne-Sport 
+ - Trophées : 10 (1 Coupes du Monde + 0 Champions League + 1 Coupe d'Afrique des Nations + 1 Europa League + 1 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 0 Super Coupes Nationales ) 
+82 : Anthony Gordon, le Aillier Gauche Anglais(['Newcastle United', 'Lazio', 'FC Ostrovets', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 84 Buts, 54 Passes Décisives, 21 Cartons Jaunes, 4 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 60 Millions d'Euro à 24 ans au Newcastle United 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+83 : Juan García, le Défenseur Centrale Paraguayens(['FC Bayern München', 'Rangers FC', 'Nottingham Forest']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 36 Buts, 12 Passes Décisives, 77 % de Tacles Réussis, 62 Cartons Jaunes, 23 Cartons Rouges 
+ - 58 Millions d'Euro à 28 
+ - Prime : 59 Millions d'Euro à 23 ans au Nottingham Forest 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 2 Copa America + 1 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+84 : Rami Al-Jbour, le Latéral Gauche Jordanien(['Spezia', 'Baltic Football Academy']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 37 Buts, 70 Passes Décisives, 18 % de Tacles Réussis, 88 Cartons Jaunes, 21 Cartons Rouges 
+ - 1 Millions d'Euro à 37 
+ - Prime : 58 Millions d'Euro à 24 ans au Spezia 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Asie des Nations + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+85 : Hyeon-joon Yoo, le Gardien Coréen(['Fiorentina']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 1 UEFA Man of the Year, 
+ - Stats : 2 Buts, 14 Passes Décisives, 81 Clean Sheet, 8 Cartons Jaunes, 7 Cartons Rouges 
+ - 57 Millions d'Euro à 22 
+ - Prime : 57 Millions d'Euro à 22 ans au Fiorentina 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 2 Coupe d'Asie des Nations + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+86 : Farhad Soleimani, le Milieux Iranien(['Como', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 45 Buts, 47 Passes Décisives, 642 Passes Clés, 74 Cartons Jaunes, 23 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 57 Millions d'Euro à 27 ans au Como 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Asie des Nations + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+87 : Alejandro Balde, le Latéral Gauche Espagnol(['FC Barcelona', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 30 Buts, 58 Passes Décisives, 28 % de Tacles Réussis, 111 Cartons Jaunes, 32 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 57 Millions d'Euro à 21 ans au FC Barcelona 
+ - Trophées : 28 (0 Coupes du Monde + 3 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 12 Championnats + 6 Coupes Nationales + 3 UEFA Super Cup + 4 Super Coupes Nationales ) 
+88 : Yann Sturm, le Aillier Gauche Allemand(['SC Freiburg', 'Fenerbahçe SK', 'Liverpool', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 134 Buts, 79 Passes Décisives, 25 Cartons Jaunes, 9 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 56 Millions d'Euro à 28 ans au Liverpool 
+ - Trophées : 38 (0 Coupes du Monde + 7 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 10 Championnats + 10 Coupes Nationales + 7 UEFA Super Cup + 4 Super Coupes Nationales ) 
+89 : Friedrich Weber, le Défenseur Centrale Allemand(['Eintracht Frankfurt', 'NK Olimpija Ljubljana']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 35 Buts, 18 Passes Décisives, 79 % de Tacles Réussis, 51 Cartons Jaunes, 21 Cartons Rouges 
+ - 55 Millions d'Euro à 29 
+ - Prime : 55 Millions d'Euro à 29 ans au NK Olimpija Ljubljana 
+ - Trophées : 9 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 1 Europa Conference League + 7 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+90 : Jonas Steiner, le Défenseur Centrale Suisse(['FK Baranavitchy', 'Millwall FC', 'Atlético Madrid', 'CD Leganés']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 29 Buts, 9 Passes Décisives, 58 % de Tacles Réussis, 55 Cartons Jaunes, 16 Cartons Rouges 
+ - 41 Millions d'Euro à 29 
+ - Prime : 55 Millions d'Euro à 25 ans au Atlético Madrid 
+ - Trophées : 11 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 4 Coupes Nationales + 1 UEFA Super Cup + 3 Super Coupes Nationales ) 
+91 : Carlos Ruíz, le Latéral Gauche Vénézuélien(['SC Freiburg', 'Brentford', 'Aston Villa', 'KV Mechelen', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 28 Buts, 68 Passes Décisives, 45 % de Tacles Réussis, 83 Cartons Jaunes, 23 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 55 Millions d'Euro à 29 ans au Aston Villa 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 1 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+92 : Mateo Retegui, le Buteur Italien(['Atalanta', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 185 Buts, 43 Passes Décisives, 17 Cartons Jaunes, 7 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 55 Millions d'Euro à 30 ans au Atalanta 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+93 : Lorenzo Bruno, le Défenseur Centrale Italien(['Racing Santander', 'Viktoria Plzen']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 22 Buts, 9 Passes Décisives, 76 % de Tacles Réussis, 37 Cartons Jaunes, 15 Cartons Rouges 
+ - 54 Millions d'Euro à 25 
+ - Prime : 54 Millions d'Euro à 25 ans au Viktoria Plzen 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+94 : Ronald Araujo, le Défenseur Centrale Uruguayen(['FC Barcelona', 'AFC Bournemouth', 'Sporting CP', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 32 Buts, 11 Passes Décisives, 58 % de Tacles Réussis, 75 Cartons Jaunes, 30 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 54 Millions d'Euro à 29 ans au AFC Bournemouth 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+95 : Nicola Rossi, le Gardien Italien(['Sheffield United']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 10 Buts, 21 Passes Décisives, 98 Clean Sheet, 31 Cartons Jaunes, 16 Cartons Rouges 
+ - 40 Millions d'Euro à 29 
+ - Prime : 52 Millions d'Euro à 21 ans au Sheffield United 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+96 : Julien Girard, le Aillier Droit Français(['VfB Stuttgart']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 62 Buts, 50 Passes Décisives, 5 Cartons Jaunes, 5 Cartons Rouges 
+ - 50 Millions d'Euro à 22 
+ - Prime : 52 Millions d'Euro à 21 ans au VfB Stuttgart 
+ - Trophées : 1 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+97 : Johann Schulz, le Milieux Allemand(['SC Freiburg']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 37 Buts, 43 Passes Décisives, 587 Passes Clés, 42 Cartons Jaunes, 11 Cartons Rouges 
+ - 36 Millions d'Euro à 30 
+ - Prime : 50 Millions d'Euro à 29 ans au SC Freiburg 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+98 : Naoufel El Hannach, le Défenseur Centrale Marocain(['Paris Saint-Germain', 'Lazio', 'AC Horsens', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 44 Buts, 21 Passes Décisives, 46 % de Tacles Réussis, 109 Cartons Jaunes, 47 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 50 Millions d'Euro à 31 ans au Lazio 
+ - Trophées : 14 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 1 Europa League + 0 Europa Conference League + 6 Championnats + 3 Coupes Nationales + 1 UEFA Super Cup + 3 Super Coupes Nationales ) 
+99 : Stefan Mitev, le Buteur Macédonien(['Olympiakos', 'Montpellier HSC']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 114 Buts, 27 Passes Décisives, 13 Cartons Jaunes, 4 Cartons Rouges 
+ - 47 Millions d'Euro à 22 
+ - Prime : 47 Millions d'Euro à 22 ans au Montpellier HSC 
+ - Trophées : 10 (0 Coupes du Monde + 2 Champions League + 1 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 5 Championnats + 1 Coupes Nationales + 1 UEFA Super Cup + 0 Super Coupes Nationales ) 
+100 : Nuno Tavares, le Latéral Gauche Portugais(['Arsenal', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 21 Buts, 54 Passes Décisives, 34 % de Tacles Réussis, 86 Cartons Jaunes, 22 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 47 Millions d'Euro à 29 ans au Arsenal 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+101 : James Norris, le Latéral Gauche Anglais(['Liverpool', 'FC Hansa Rostock', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 23 Buts, 62 Passes Décisives, 28 % de Tacles Réussis, 81 Cartons Jaunes, 20 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 47 Millions d'Euro à 27 ans au Liverpool 
+ - Trophées : 23 (0 Coupes du Monde + 4 Champions League + 0 Euro + 1 Nations Leagues + 0 Europa League + 0 Europa Conference League + 6 Championnats + 6 Coupes Nationales + 3 UEFA Super Cup + 3 Super Coupes Nationales ) 
+102 : André Gomes, le Milieux Offensif Portugais(['Olympiakos', 'AS Monaco', 'Brighton & Hove Albion', 'Arminia Bielefeld', 'AC Horsens']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 50 Buts, 54 Passes Décisives, 31 Cartons Jaunes, 3 Cartons Rouges 
+ - 32 Millions d'Euro à 30 
+ - Prime : 45 Millions d'Euro à 29 ans au AC Horsens 
+ - Trophées : 12 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 7 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+103 : Helmut Schmidt, le Gardien Allemand(['SV Werder Bremen', 'Lazio', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 6 Buts, 21 Passes Décisives, 135 Clean Sheet, 55 Cartons Jaunes, 20 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 44 Millions d'Euro à 31 ans au Lazio 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 4 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+104 : Luis Sánchez, le Milieux Vénézuélien(['RC Celta', 'PSV', 'Millwall FC', 'Hapoel Jerusalem FC', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 46 Buts, 53 Passes Décisives, 700 Passes Clés, 65 Cartons Jaunes, 19 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 44 Millions d'Euro à 29 ans au Millwall FC 
+ - Trophées : 23 (0 Coupes du Monde + 1 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 8 Championnats + 7 Coupes Nationales + 1 UEFA Super Cup + 6 Super Coupes Nationales ) 
+105 : Alejandro Alvarez, le Milieux Espagnol(['Como', 'SC Freiburg', 'IK Oddevold', 'RWDM', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 45 Buts, 49 Passes Décisives, 682 Passes Clés, 66 Cartons Jaunes, 12 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 44 Millions d'Euro à 26 ans au Como 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+106 : Nabil Al-Nassir, le Gardien Iraquien(['Lazio']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 8 Buts, 18 Passes Décisives, 111 Clean Sheet, 49 Cartons Jaunes, 24 Cartons Rouges 
+ - 43 Millions d'Euro à 30 
+ - Prime : 43 Millions d'Euro à 30 ans au Lazio 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Asie des Nations + 0 Europa League + 0 Europa Conference League + 4 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+107 : Pablo Muñoz, le Défenseur Centrale Espagnol(['Arsenal', 'Sheffield United']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 32 Buts, 14 Passes Décisives, 60 % de Tacles Réussis, 61 Cartons Jaunes, 27 Cartons Rouges 
+ - 5 Millions d'Euro à 28 
+ - Prime : 42 Millions d'Euro à 27 ans au Sheffield United 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+108 : Evann Guessand, le Buteur Ivoirien(['OGC Nice', 'Arsenal', 'Libre', 'Spezia', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 209 Buts, 50 Passes Décisives, 29 Cartons Jaunes, 8 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 42 Millions d'Euro à 30 ans au Arsenal 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+109 : Matteo Ricci, le Buteur Italien(['Como', 'Royal Charleroi SC', 'RC Deportivo de la Coruna', 'Żurrieq FC']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 127 Buts, 34 Passes Décisives, 31 Cartons Jaunes, 12 Cartons Rouges 
+ - 1 Millions d'Euro à 35 
+ - Prime : 41 Millions d'Euro à 25 ans au RC Deportivo de la Coruna 
+ - Trophées : 14 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 3 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales ) 
+110 : Ahmad Mohammadi, le Latéral Gauche Iranien(['Paris Saint-Germain', 'Rangers FC', 'Fiorentina', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 25 Buts, 71 Passes Décisives, 38 % de Tacles Réussis, 100 Cartons Jaunes, 27 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 41 Millions d'Euro à 28 ans au Fiorentina 
+ - Trophées : 19 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Asie des Nations + 0 Europa League + 0 Europa Conference League + 7 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales ) 
+111 : Denzel Dumfries, le Latéral Droit Néerlandais(['Inter Milan', '1. FC Union Berlin', 'KS Pogradec', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 20 Buts, 59 Passes Décisives, 25 % de Tacles Réussis, 84 Cartons Jaunes, 27 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 41 Millions d'Euro à 28 ans au 1. FC Union Berlin 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+112 : Benjamin Pavard, le Défenseur Centrale Français(['Inter Milan', 'Yverdon Sport', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 23 Buts, 11 Passes Décisives, 55 % de Tacles Réussis, 83 Cartons Jaunes, 38 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 41 Millions d'Euro à 29 ans au Inter Milan 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 1 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+113 : Hyeon-joon Oh, le Latéral Droit Coréen(['Radnik Bijeljina', 'Libre', 'Borac Banja Luka']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 12 Buts, 32 Passes Décisives, 30 % de Tacles Réussis, 16 Cartons Jaunes, 4 Cartons Rouges 
+ - 30 Millions d'Euro à 24 
+ - Prime : 40 Millions d'Euro à 22 ans au Radnik Bijeljina 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Asie des Nations + 1 Europa League + 1 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+114 : Wesley Adeh, le Milieux Défensif Allemand(['SV Werder Bremen', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 56 Buts, 22 Passes Décisives, 59 % de Tacles Réussis, 111 Cartons Jaunes, 33 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 40 Millions d'Euro à 29 ans au SV Werder Bremen 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+115 : José Silva, le Latéral Droit Portugais(['Sporting CP', 'AC Carpi', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 22 Buts, 68 Passes Décisives, 21 % de Tacles Réussis, 127 Cartons Jaunes, 32 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 40 Millions d'Euro à 25 ans au Sporting CP 
+ - Trophées : 9 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 1 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+116 : Iosefo Savou, le Défenseur Centrale Fidjien(['SL Benfica', 'Udinese', 'Burnley', 'VfB Stuttgart', 'Skënderbeu Korçë']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 50 Buts, 18 Passes Décisives, 71 % de Tacles Réussis, 109 Cartons Jaunes, 43 Cartons Rouges 
+ - 1 Millions d'Euro à 41 
+ - Prime : 39 Millions d'Euro à 30 ans au VfB Stuttgart 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Océanie + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+117 : Philippe Girard, le Aillier Droit Français(['SS Juve Stabia']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 36 Buts, 26 Passes Décisives, 4 Cartons Jaunes, 1 Cartons Rouges 
+ - 39 Millions d'Euro à 22 
+ - Prime : 39 Millions d'Euro à 22 ans au SS Juve Stabia 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+118 : Santiago Fernández, le Défenseur Centrale Chilien(['AS Monaco', 'FK Humenné', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 39 Buts, 18 Passes Décisives, 57 % de Tacles Réussis, 80 Cartons Jaunes, 47 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 39 Millions d'Euro à 26 ans au AS Monaco 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+119 : Soufiane Bouaziz, le Buteur Marocain(['Olympiakos', 'Le Havre AC']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 200 Buts, 48 Passes Décisives, 46 Cartons Jaunes, 22 Cartons Rouges 
+ - 1 Millions d'Euro à 35 
+ - Prime : 38 Millions d'Euro à 23 ans au Olympiakos 
+ - Trophées : 10 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 8 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+120 : Peter Pule, le Gardien Salomonien(['Atlético Madrid', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 11 Buts, 17 Passes Décisives, 126 Clean Sheet, 74 Cartons Jaunes, 28 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 38 Millions d'Euro à 30 ans au Atlético Madrid 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Océanie + 0 Europa League + 0 Europa Conference League + 3 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+121 : Matthias Braunöder, le Milieux Autrichien(['Como', 'Lillestrom SK', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 46 Buts, 47 Passes Décisives, 616 Passes Clés, 50 Cartons Jaunes, 11 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 38 Millions d'Euro à 31 ans au Como 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+122 : Daniel Wilson, le Milieux Anglais(['Nottingham Forest', 'Ballinamallard United']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 26 Buts, 30 Passes Décisives, 362 Passes Clés, 32 Cartons Jaunes, 8 Cartons Rouges 
+ - 1 Millions d'Euro à 32 
+ - Prime : 37 Millions d'Euro à 25 ans au Nottingham Forest 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+123 : Christos Margaritis, le Gardien Grec(['Lions Gibraltar', 'FF Jaro', 'TSG 1899 Hoffenheim']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 1 UEFA Man of the Year, 
+ - Stats : 10 Buts, 11 Passes Décisives, 88 Clean Sheet, 52 Cartons Jaunes, 25 Cartons Rouges 
+ - 11 Millions d'Euro à 31 
+ - Prime : 37 Millions d'Euro à 29 ans au TSG 1899 Hoffenheim 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+124 : Louis Dubois, le Milieux Offensif Français(['Atlético Madrid']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 41 Buts, 45 Passes Décisives, 27 Cartons Jaunes, 6 Cartons Rouges 
+ - 1 Millions d'Euro à 32 
+ - Prime : 37 Millions d'Euro à 22 ans au Atlético Madrid 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+125 : Ricardo Reyes, le Aillier Droit Vénézuélien(['LASK Linz', 'Montpellier HSC']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 20 Buts, 19 Passes Décisives, 1 Cartons Jaunes, 0 Cartons Rouges 
+ - 36 Millions d'Euro à 21 
+ - Prime : 36 Millions d'Euro à 21 ans au Montpellier HSC 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+126 : Min-jun Cho, le Milieux Défensif Coréen(['RC Deportivo de la Coruna']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 15 Buts, 8 Passes Décisives, 69 % de Tacles Réussis, 18 Cartons Jaunes, 1 Cartons Rouges 
+ - 36 Millions d'Euro à 22 
+ - Prime : 36 Millions d'Euro à 22 ans au RC Deportivo de la Coruna 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 2 Coupe d'Asie des Nations + 1 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+127 : Fernando Jimenez, le Latéral Gauche Espagnol(['Hradec Kralove', 'RC Deportivo de la Coruna']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 13 Buts, 33 Passes Décisives, 34 % de Tacles Réussis, 57 Cartons Jaunes, 14 Cartons Rouges 
+ - 29 Millions d'Euro à 29 
+ - Prime : 36 Millions d'Euro à 24 ans au RC Deportivo de la Coruna 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+128 : Louis Mouquet, le Gardien Portugais(['Paris Saint-Germain', 'SL Benfica', 'FC Graffin Vlašim', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 13 Buts, 29 Passes Décisives, 147 Clean Sheet, 69 Cartons Jaunes, 23 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 33 Millions d'Euro à 34 ans au SL Benfica 
+ - Trophées : 17 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 7 Coupes Nationales + 1 UEFA Super Cup + 6 Super Coupes Nationales ) 
+129 : Mamadou Barrow, le Défenseur Centrale Gambien(['Nottingham Forest', 'Universitatea Craiova']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 15 Buts, 5 Passes Décisives, 47 % de Tacles Réussis, 60 Cartons Jaunes, 24 Cartons Rouges 
+ - 6 Millions d'Euro à 28 
+ - Prime : 32 Millions d'Euro à 23 ans au Nottingham Forest 
+ - Trophées : 2 (1 Coupes du Monde + 0 Champions League + 1 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+130 : Alessio Furlanetto, le Gardien Italien(['Lazio', 'Suspendu', 'Lecce', 'Stade Malherbe Caen', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 14 Buts, 24 Passes Décisives, 131 Clean Sheet, 49 Cartons Jaunes, 19 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 32 Millions d'Euro à 24 ans au Lazio 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 1 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+131 : Odilon Kossounou, le Défenseur Centrale Ivoirien(['Bayer 04 Leverkusen', 'FK Ienisseï Krasnoïarsk', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 24 Buts, 10 Passes Décisives, 49 % de Tacles Réussis, 85 Cartons Jaunes, 38 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 32 Millions d'Euro à 27 ans au Bayer 04 Leverkusen 
+ - Trophées : 4 (0 Coupes du Monde + 1 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 0 Super Coupes Nationales ) 
+132 : Miguel Reyes, le Latéral Droit Mexicain(['Liverpool', 'VfB Stuttgart', 'KAA Gent']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 29 Buts, 71 Passes Décisives, 39 % de Tacles Réussis, 105 Cartons Jaunes, 31 Cartons Rouges 
+ - 1 Millions d'Euro à 40 
+ - Prime : 31 Millions d'Euro à 25 ans au Liverpool 
+ - Trophées : 25 (0 Coupes du Monde + 4 Champions League + 1 Copa America + 0 Europa League + 0 Europa Conference League + 6 Championnats + 6 Coupes Nationales + 4 UEFA Super Cup + 4 Super Coupes Nationales ) 
+133 : Peter Hou, le Latéral Gauche Salomonien(['Atlético Madrid', 'FC Urartu II', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 20 Buts, 58 Passes Décisives, 57 % de Tacles Réussis, 120 Cartons Jaunes, 39 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 30 Millions d'Euro à 24 ans au Atlético Madrid 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Océanie + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+134 : Noah Davis, le Gardien Américain(['1. FC Kaiserslautern']), Stats carrière : 
+ - 1 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 1 Buts, 7 Passes Décisives, 38 Clean Sheet, 10 Cartons Jaunes, 4 Cartons Rouges 
+ - 30 Millions d'Euro à 24 
+ - Prime : 30 Millions d'Euro à 24 ans au 1. FC Kaiserslautern 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+135 : Carlos Jimenez, le Milieux Offensif Espagnol(['Liverpool', 'AC Horsens']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 42 Buts, 44 Passes Décisives, 27 Cartons Jaunes, 4 Cartons Rouges 
+ - 1 Millions d'Euro à 32 
+ - Prime : 30 Millions d'Euro à 23 ans au AC Horsens 
+ - Trophées : 21 (0 Coupes du Monde + 3 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 10 Championnats + 5 Coupes Nationales + 3 UEFA Super Cup + 0 Super Coupes Nationales ) 
+136 : Modou Dieng, le Milieux Offensif Sénégalais(['Manchester City', 'TSG 1899 Hoffenheim']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 60 Buts, 60 Passes Décisives, 38 Cartons Jaunes, 10 Cartons Rouges 
+ - 1 Millions d'Euro à 33 
+ - Prime : 30 Millions d'Euro à 18 ans au Manchester City 
+ - Trophées : 10 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 2 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+137 : Johann Weber, le Milieux Offensif Allemand(['FC Bayern München', 'Empoli', 'Ayr United FC', 'Newtown Association', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 53 Buts, 53 Passes Décisives, 36 Cartons Jaunes, 9 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 30 Millions d'Euro à 24 ans au FC Bayern München 
+ - Trophées : 5 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 0 Super Coupes Nationales ) 
+138 : Jonathan Tah, le Défenseur Centrale Allemand(['FC Bayern München', 'Lechia Gdansk', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 33 Buts, 15 Passes Décisives, 77 % de Tacles Réussis, 60 Cartons Jaunes, 30 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 30 Millions d'Euro à 31 ans au FC Bayern München 
+ - Trophées : 6 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales ) 
+139 : Willem Bakker, le Aillier Gauche Néerlandais(['Spezia']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 46 Buts, 25 Passes Décisives, 12 Cartons Jaunes, 6 Cartons Rouges 
+ - 11 Millions d'Euro à 24 
+ - Prime : 29 Millions d'Euro à 20 ans au Spezia 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+140 : Ibrahim Traoré, le Milieux Défensif Ivoirien(['Watford', 'NK Olimpija Ljubljana', 'Sarpsborg 08 FF', 'Libre', 'Dinamo Zagreb']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 36 Buts, 21 Passes Décisives, 68 % de Tacles Réussis, 60 Cartons Jaunes, 23 Cartons Rouges 
+ - 1 Millions d'Euro à 35 
+ - Prime : 29 Millions d'Euro à 24 ans au Watford 
+ - Trophées : 12 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 1 Europa League + 1 Europa Conference League + 7 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+141 : Imre Lukács, le Défenseur Centrale Hongrois(['RB Leipzig', 'Libre', 'Silkeborg IF', 'GIF Sundsvall', 'AB Argir', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 33 Buts, 20 Passes Décisives, 59 % de Tacles Réussis, 81 Cartons Jaunes, 30 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 29 Millions d'Euro à 28 ans au RB Leipzig 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+142 : Konstantinos Tzolakis, le Gardien Grec(['Olympiakos', 'Anórthosis Famagouste', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 1 UEFA Man of the Year, 
+ - Stats : 19 Buts, 20 Passes Décisives, 102 Clean Sheet, 74 Cartons Jaunes, 26 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 29 Millions d'Euro à 31 ans au Olympiakos 
+ - Trophées : 18 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 13 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+143 : Wolfgang Wolf, le Buteur Allemand(['FC Barcelona']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 50 Buts, 14 Passes Décisives, 7 Cartons Jaunes, 4 Cartons Rouges 
+ - 28 Millions d'Euro à 26 
+ - Prime : 28 Millions d'Euro à 26 ans au FC Barcelona 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+144 : Agustín Gómez, le Défenseur Centrale Uruguayen(['Juventus']), Stats carrière : 
+ - 1 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 8 Buts, 3 Passes Décisives, 56 % de Tacles Réussis, 29 Cartons Jaunes, 11 Cartons Rouges 
+ - 28 Millions d'Euro à 23 
+ - Prime : 28 Millions d'Euro à 23 ans au Juventus 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+145 : Georges Renard, le Milieux Défensif Français(['AJ Auxerre', 'Atlético Madrid', 'Empoli']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 19 Buts, 10 Passes Décisives, 71 % de Tacles Réussis, 32 Cartons Jaunes, 11 Cartons Rouges 
+ - 27 Millions d'Euro à 25 
+ - Prime : 27 Millions d'Euro à 25 ans au Empoli 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+146 : Tariq Al-Khatib, le Défenseur Centrale Syriens(['Roma']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 11 Buts, 3 Passes Décisives, 61 % de Tacles Réussis, 57 Cartons Jaunes, 22 Cartons Rouges 
+ - 9 Millions d'Euro à 25 
+ - Prime : 26 Millions d'Euro à 18 ans au Roma 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Asie des Nations + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+147 : Ihor Tymoshenko, le Défenseur Centrale Ukrainien(['Red Star FC', 'RC Deportivo de la Coruna']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 7 Buts, 8 Passes Décisives, 51 % de Tacles Réussis, 30 Cartons Jaunes, 12 Cartons Rouges 
+ - 6 Millions d'Euro à 24 
+ - Prime : 26 Millions d'Euro à 21 ans au RC Deportivo de la Coruna 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+148 : Mustafa Şahin, le Milieux Défensif Turque(['VfB Stuttgart', 'SC Freiburg']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 28 Buts, 15 Passes Décisives, 69 % de Tacles Réussis, 58 Cartons Jaunes, 24 Cartons Rouges 
+ - 11 Millions d'Euro à 33 
+ - Prime : 26 Millions d'Euro à 30 ans au SC Freiburg 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 4 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+149 : Renato Sanches, le Milieux Portugais(['Paris Saint-Germain', 'Marek Dupnitsa', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 31 Buts, 30 Passes Décisives, 445 Passes Clés, 46 Cartons Jaunes, 12 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 26 Millions d'Euro à 29 ans au Paris Saint-Germain 
+ - Trophées : 9 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 6 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales ) 
+150 : Henri Gautier, le Milieux Défensif Français(['FK Ohrid', 'Paphos FC', 'Hamburger SV', 'Kaysar Kyzylorda', 'Sheffield United']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 28 Buts, 14 Passes Décisives, 59 % de Tacles Réussis, 90 Cartons Jaunes, 30 Cartons Rouges 
+ - 1 Millions d'Euro à 38 
+ - Prime : 25 Millions d'Euro à 22 ans au FK Ohrid 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales ) 
+151 : Luis Herrera, le Buteur Argentin(['Lazio', 'ASK Voitsberg', 'Tallinna Kalev U21']), Stats carrière : 
+ - 1 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 55 Buts, 13 Passes Décisives, 29 Cartons Jaunes, 12 Cartons Rouges 
+ - 5 Millions d'Euro à 29 
+ - Prime : 25 Millions d'Euro à 18 ans au Lazio 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+152 : José Mabunda, le Latéral Gauche Mozambicain(['Atlético Madrid', 'Eyüpspor', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 11 Buts, 36 Passes Décisives, 36 % de Tacles Réussis, 84 Cartons Jaunes, 27 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 25 Millions d'Euro à 27 ans au Eyüpspor 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+153 : Georges Girault, le Buteur Français(['Lazio', 'Gimnástica Segoviana', 'CD Nacional']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 51 Buts, 17 Passes Décisives, 17 Cartons Jaunes, 6 Cartons Rouges 
+ - 17 Millions d'Euro à 27 
+ - Prime : 24 Millions d'Euro à 26 ans au CD Nacional 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+154 : Alex Murphy, le Latéral Gauche Irlandais(['Newcastle United', 'FK Skopje', 'Libre', 'B36 Tórshavn', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 38 Buts, 94 Passes Décisives, 48 % de Tacles Réussis, 89 Cartons Jaunes, 26 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 24 Millions d'Euro à 26 ans au Newcastle United 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+155 : Bakary Konaté, le Aillier Gauche Malien(['Southampton']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 65 Buts, 37 Passes Décisives, 19 Cartons Jaunes, 6 Cartons Rouges 
+ - 18 Millions d'Euro à 30 
+ - Prime : 23 Millions d'Euro à 29 ans au Southampton 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+156 : Michal Šimko, le Défenseur Centrale Slovaque(['Paris Saint-Germain', 'SK Beveren']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 25 Buts, 9 Passes Décisives, 71 % de Tacles Réussis, 93 Cartons Jaunes, 33 Cartons Rouges 
+ - 1 Millions d'Euro à 35 
+ - Prime : 23 Millions d'Euro à 21 ans au Paris Saint-Germain 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+157 : Issam Bouaziz, le Latéral Droit Marocain(['Villareal CF', 'Celta de Vigo Fortuna']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 11 Buts, 25 Passes Décisives, 30 % de Tacles Réussis, 66 Cartons Jaunes, 22 Cartons Rouges 
+ - 1 Millions d'Euro à 32 
+ - Prime : 23 Millions d'Euro à 24 ans au Villareal CF 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+158 : Alain Girault, le Aillier Droit Français(['Liverpool']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 11 Buts, 5 Passes Décisives, 6 Cartons Jaunes, 3 Cartons Rouges 
+ - 7 Millions d'Euro à 25 
+ - Prime : 23 Millions d'Euro à 22 ans au Liverpool 
+ - Trophées : 2 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+159 : Juan Martinez, le Milieux Argentin(['Liverpool', 'FC Lausanne-Sport']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 9 Buts, 15 Passes Décisives, 226 Passes Clés, 47 Cartons Jaunes, 7 Cartons Rouges 
+ - 1 Millions d'Euro à 30 
+ - Prime : 23 Millions d'Euro à 19 ans au Liverpool 
+ - Trophées : 16 (0 Coupes du Monde + 1 Champions League + 0 Copa America + 1 Europa League + 1 Europa Conference League + 7 Championnats + 3 Coupes Nationales + 3 UEFA Super Cup + 0 Super Coupes Nationales ) 
+160 : Théophile Durand, le Aillier Gauche Français(['Liverpool']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 10 Buts, 2 Passes Décisives, 6 Cartons Jaunes, 2 Cartons Rouges 
+ - 13 Millions d'Euro à 22 
+ - Prime : 23 Millions d'Euro à 19 ans au Liverpool 
+ - Trophées : 2 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+161 : Trent Kone-Doherty, le Aillier Gauche Irlandais(['Liverpool', 'Universitatea Cluj', 'Shirak FC', 'Romanija Pale', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 103 Buts, 59 Passes Décisives, 31 Cartons Jaunes, 13 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 23 Millions d'Euro à 29 ans au Liverpool 
+ - Trophées : 36 (0 Coupes du Monde + 7 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 10 Championnats + 8 Coupes Nationales + 7 UEFA Super Cup + 4 Super Coupes Nationales ) 
+162 : Matthew Johnson, le Milieux Offensif Anglais(['Liverpool', 'Bnei Yehoudah Tel Aviv FC']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 11 Buts, 18 Passes Décisives, 9 Cartons Jaunes, 1 Cartons Rouges 
+ - 12 Millions d'Euro à 25 
+ - Prime : 22 Millions d'Euro à 20 ans au Liverpool 
+ - Trophées : 1 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+163 : Héctor Martínez, le Gardien Vénézuélien(['Fiorentina']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 1 Buts, 3 Passes Décisives, 17 Clean Sheet, 5 Cartons Jaunes, 3 Cartons Rouges 
+ - 22 Millions d'Euro à 23 
+ - Prime : 22 Millions d'Euro à 23 ans au Fiorentina 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+164 : Ali Al-Awadi, le Milieux Défensif Jordanien(['Olympiakos']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 28 Buts, 14 Passes Décisives, 61 % de Tacles Réussis, 85 Cartons Jaunes, 23 Cartons Rouges 
+ - 1 Millions d'Euro à 34 
+ - Prime : 22 Millions d'Euro à 23 ans au Olympiakos 
+ - Trophées : 23 (0 Coupes du Monde + 2 Champions League + 0 Coupe d'Asie des Nations + 0 Europa League + 0 Europa Conference League + 13 Championnats + 6 Coupes Nationales + 2 UEFA Super Cup + 0 Super Coupes Nationales ) 
+165 : Matteo Lavelli, le Buteur Italien(['Inter Milan', 'FK Orenbourg', 'FF Jaro']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 250 Buts, 61 Passes Décisives, 52 Cartons Jaunes, 20 Cartons Rouges 
+ - 1 Millions d'Euro à 41 
+ - Prime : 22 Millions d'Euro à 22 ans au Inter Milan 
+ - Trophées : 11 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 1 Europa Conference League + 3 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+166 : Federico Chinetti, le Buteur Italien(['Como', 'AC Libertas', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 233 Buts, 57 Passes Décisives, 45 Cartons Jaunes, 15 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 22 Millions d'Euro à 29 ans au Como 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+167 : Mario Gutierrez, le Latéral Droit Espagnol(['FC Barcelona']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 2 Buts, 5 Passes Décisives, 28 % de Tacles Réussis, 28 Cartons Jaunes, 7 Cartons Rouges 
+ - 6 Millions d'Euro à 25 
+ - Prime : 22 Millions d'Euro à 22 ans au FC Barcelona 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+168 : Jorge Romero, le Latéral Droit Espagnol(['Real Betis Balompié', 'Juventus']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 21 Buts, 52 Passes Décisives, 19 % de Tacles Réussis, 86 Cartons Jaunes, 28 Cartons Rouges 
+ - 1 Millions d'Euro à 34 
+ - Prime : 22 Millions d'Euro à 19 ans au Real Betis Balompié 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+169 : Pedro Ferreira, le Défenseur Centrale Brésilien(['Paris Saint-Germain']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 22 Buts, 15 Passes Décisives, 49 % de Tacles Réussis, 114 Cartons Jaunes, 43 Cartons Rouges 
+ - 1 Millions d'Euro à 34 
+ - Prime : 22 Millions d'Euro à 19 ans au Paris Saint-Germain 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+170 : Benjamin Brown, le Buteur Néo-Zelandais(['RC Deportivo de la Coruna', 'Suspendu']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 78 Buts, 17 Passes Décisives, 15 Cartons Jaunes, 6 Cartons Rouges 
+ - 2 Millions d'Euro à 21 
+ - Prime : 21 Millions d'Euro à 18 ans au RC Deportivo de la Coruna 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Océanie + 1 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+171 : Javier Lopez, le Aillier Droit Espagnol(['Millwall FC']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 10 Buts, 7 Passes Décisives, 3 Cartons Jaunes, 2 Cartons Rouges 
+ - 21 Millions d'Euro à 20 
+ - Prime : 21 Millions d'Euro à 20 ans au Millwall FC 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+172 : Mark Walker, le Milieux Anglais(['Nottingham Forest', 'Mjøndalen IF Fotball']), Stats carrière : 
+ - 1 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 17 Buts, 15 Passes Décisives, 234 Passes Clés, 31 Cartons Jaunes, 8 Cartons Rouges 
+ - 16 Millions d'Euro à 29 
+ - Prime : 21 Millions d'Euro à 21 ans au Nottingham Forest 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+173 : Lamine Traoré, le Latéral Droit Malien(['Millwall FC']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 11 Buts, 43 Passes Décisives, 39 % de Tacles Réussis, 63 Cartons Jaunes, 20 Cartons Rouges 
+ - 1 Millions d'Euro à 34 
+ - Prime : 21 Millions d'Euro à 25 ans au Millwall FC 
+ - Trophées : 19 (0 Coupes du Monde + 1 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 5 Championnats + 7 Coupes Nationales + 1 UEFA Super Cup + 5 Super Coupes Nationales ) 
+174 : Laurent Moreau, le Défenseur Centrale Français(['Atlético Madrid']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 22 Buts, 20 Passes Décisives, 62 % de Tacles Réussis, 111 Cartons Jaunes, 52 Cartons Rouges 
+ - 1 Millions d'Euro à 34 
+ - Prime : 21 Millions d'Euro à 19 ans au Atlético Madrid 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+175 : Ahmed Al-Kubaisi, le Milieux Défensif Iraquien(['Fiorentina']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 26 Buts, 12 Passes Décisives, 50 % de Tacles Réussis, 71 Cartons Jaunes, 24 Cartons Rouges 
+ - 1 Millions d'Euro à 34 
+ - Prime : 21 Millions d'Euro à 27 ans au Fiorentina 
+ - Trophées : 13 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Asie des Nations + 0 Europa League + 0 Europa Conference League + 3 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales ) 
+176 : Matai Akinmboni, le Défenseur Centrale Américain(['AFC Bournemouth', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 44 Buts, 20 Passes Décisives, 63 % de Tacles Réussis, 151 Cartons Jaunes, 60 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 20 Millions d'Euro à 21 ans au AFC Bournemouth 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+177 : Gabriel Vieira, le Milieux Offensif Brésilien(['Liverpool']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 14 Buts, 17 Passes Décisives, 17 Cartons Jaunes, 2 Cartons Rouges 
+ - 4 Millions d'Euro à 27 
+ - Prime : 20 Millions d'Euro à 22 ans au Liverpool 
+ - Trophées : 7 (0 Coupes du Monde + 1 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 0 Championnats + 4 Coupes Nationales + 1 UEFA Super Cup + 1 Super Coupes Nationales ) 
+178 : Guille Fernandez, le Milieux Espagnol(['FC Barcelona', 'Javor Ivanjica', 'Aubagne FC', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 57 Buts, 51 Passes Décisives, 756 Passes Clés, 84 Cartons Jaunes, 17 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 20 Millions d'Euro à 25 ans au FC Barcelona 
+ - Trophées : 19 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 8 Championnats + 6 Coupes Nationales + 1 UEFA Super Cup + 3 Super Coupes Nationales ) 
+179 : Bruno Ogbus, le Défenseur Centrale Suisse(['SC Freiburg', 'Arsenal Toula', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 31 Buts, 8 Passes Décisives, 58 % de Tacles Réussis, 129 Cartons Jaunes, 53 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 20 Millions d'Euro à 23 ans au SC Freiburg 
+ - Trophées : 7 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+180 : Bas Visser, le Milieux Offensif Néerlandais(['Sheffield United', 'Litex Lovetch', 'Levski Sofia']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 31 Buts, 31 Passes Décisives, 21 Cartons Jaunes, 0 Cartons Rouges 
+ - 17 Millions d'Euro à 25 
+ - Prime : 19 Millions d'Euro à 17 ans au Sheffield United 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+181 : Andre Morris, le Milieux Jamaïcain(['SV Werder Bremen']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 13 Buts, 15 Passes Décisives, 175 Passes Clés, 20 Cartons Jaunes, 5 Cartons Rouges 
+ - 19 Millions d'Euro à 25 
+ - Prime : 19 Millions d'Euro à 25 ans au SV Werder Bremen 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+182 : Alfred Tohiana, le Latéral Gauche Salomonien(['Spezia']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 35 Buts, 88 Passes Décisives, 31 % de Tacles Réussis, 95 Cartons Jaunes, 34 Cartons Rouges 
+ - 1 Millions d'Euro à 33 
+ - Prime : 19 Millions d'Euro à 20 ans au Spezia 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Océanie + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+183 : Bruno Almeida, le Aillier Gauche Brésilien(['Liverpool', 'Lincoln City', 'Suspendu']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 23 Buts, 12 Passes Décisives, 11 Cartons Jaunes, 2 Cartons Rouges 
+ - 8 Millions d'Euro à 27 
+ - Prime : 19 Millions d'Euro à 20 ans au Liverpool 
+ - Trophées : 7 (0 Coupes du Monde + 1 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 1 Super Coupes Nationales ) 
+184 : Hákon Arnar Haraldsson, le Milieux Offensif Islandais(['Lille OSC', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 39 Buts, 46 Passes Décisives, 43 Cartons Jaunes, 10 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 19 Millions d'Euro à 25 ans au Lille OSC 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+185 : Ousmane Touré, le Défenseur Centrale Français(['Lille OSC', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 40 Buts, 13 Passes Décisives, 60 % de Tacles Réussis, 94 Cartons Jaunes, 38 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 19 Millions d'Euro à 23 ans au Lille OSC 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+186 : Sanjay Jubitana, le Milieux Surinamais(['Hannover 96']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 5 Buts, 4 Passes Décisives, 58 Passes Clés, 3 Cartons Jaunes, 0 Cartons Rouges 
+ - 18 Millions d'Euro à 21 
+ - Prime : 18 Millions d'Euro à 21 ans au Hannover 96 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+187 : Attila Horváth, le Latéral Gauche Hongrois(['FC Barcelona']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 3 Buts, 9 Passes Décisives, 26 % de Tacles Réussis, 43 Cartons Jaunes, 11 Cartons Rouges 
+ - 6 Millions d'Euro à 23 
+ - Prime : 18 Millions d'Euro à 16 ans au FC Barcelona 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 4 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+188 : Cédric Kouassi, le Buteur Ivoirien(['Spezia']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 59 Buts, 11 Passes Décisives, 17 Cartons Jaunes, 5 Cartons Rouges 
+ - 5 Millions d'Euro à 29 
+ - Prime : 18 Millions d'Euro à 21 ans au Spezia 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+189 : Modou Jatta, le Milieux Gambien(['Villareal CF', 'Libre', 'FC Noah II']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 14 Buts, 13 Passes Décisives, 210 Passes Clés, 32 Cartons Jaunes, 8 Cartons Rouges 
+ - 9 Millions d'Euro à 29 
+ - Prime : 18 Millions d'Euro à 21 ans au Villareal CF 
+ - Trophées : 6 (1 Coupes du Monde + 0 Champions League + 1 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+190 : Mark Potočnik, le Gardien Slovène(['Atlético Madrid', 'FC Argeș Pitești', 'FC Metaloglobus București', 'Dordrecht']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 7 Buts, 19 Passes Décisives, 69 Clean Sheet, 70 Cartons Jaunes, 26 Cartons Rouges 
+ - 6 Millions d'Euro à 33 
+ - Prime : 18 Millions d'Euro à 22 ans au Atlético Madrid 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+191 : Jürgen Fischer, le Aillier Gauche Allemand(['Liverpool']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 16 Buts, 11 Passes Décisives, 11 Cartons Jaunes, 2 Cartons Rouges 
+ - 3 Millions d'Euro à 22 
+ - Prime : 18 Millions d'Euro à 17 ans au Liverpool 
+ - Trophées : 3 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+192 : Marc Bernal, le Milieux Défensif Espagnol(['FC Barcelona', 'HNK Rijeka', 'Udinese', '1. FSV Mainz 05', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 60 Buts, 49 Passes Décisives, 64 % de Tacles Réussis, 103 Cartons Jaunes, 47 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 18 Millions d'Euro à 18 ans au FC Barcelona 
+ - Trophées : 18 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 10 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+193 : Sean Neave, le Buteur Anglais(['Newcastle United', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 196 Buts, 43 Passes Décisives, 48 Cartons Jaunes, 14 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 18 Millions d'Euro à 19 ans au Newcastle United 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+194 : Lorenzo Bernasconi, le Aillier Gauche Italien(['Atalanta', 'Fenerbahçe SK', 'Almere City FC', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 108 Buts, 74 Passes Décisives, 36 Cartons Jaunes, 7 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 18 Millions d'Euro à 26 ans au Atalanta 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+195 : Luke Namu, le Aillier Gauche Salomonien(['FC Lausanne-Sport']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 15 Buts, 7 Passes Décisives, 7 Cartons Jaunes, 2 Cartons Rouges 
+ - 3 Millions d'Euro à 26 
+ - Prime : 17 Millions d'Euro à 23 ans au FC Lausanne-Sport 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Océanie + 1 Europa League + 1 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 0 Super Coupes Nationales ) 
+196 : Luis Navarro, le Latéral Gauche Espagnol(['Atlético Madrid', 'SL Benfica B', 'Suspendu', 'FC Karpaty Lviv', 'Ulytau Zhezkazgan', 'EB/Streymur']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 19 Buts, 39 Passes Décisives, 16 % de Tacles Réussis, 88 Cartons Jaunes, 24 Cartons Rouges 
+ - 1 Millions d'Euro à 36 
+ - Prime : 17 Millions d'Euro à 22 ans au Atlético Madrid 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+197 : Maxence Caqueret, le Milieux Français(['Como', 'Paris Saint-Germain', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 26 Buts, 28 Passes Décisives, 485 Passes Clés, 69 Cartons Jaunes, 16 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 17 Millions d'Euro à 29 ans au Paris Saint-Germain 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 4 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+198 : Uwe Becker, le Milieux Défensif Allemand(['SV Werder Bremen']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 2 Buts, 1 Passes Décisives, 29 % de Tacles Réussis, 6 Cartons Jaunes, 1 Cartons Rouges 
+ - 16 Millions d'Euro à 17 
+ - Prime : 16 Millions d'Euro à 17 ans au SV Werder Bremen 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+199 : Yoram Zague, le Latéral Droit Français(['Paris Saint-Germain', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 25 Buts, 65 Passes Décisives, 28 % de Tacles Réussis, 112 Cartons Jaunes, 36 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 16 Millions d'Euro à 25 ans au Paris Saint-Germain 
+ - Trophées : 10 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 7 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales ) 
+200 : Josha Vagnoman, le Latéral Droit Allemand(['VfB Stuttgart', 'Tottenham Hotspur', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 24 Buts, 64 Passes Décisives, 21 % de Tacles Réussis, 90 Cartons Jaunes, 25 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 16 Millions d'Euro à 37 ans au VfB Stuttgart 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 1 Europa Conference League + 4 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+201 : Mohammed Salisu, le Défenseur Centrale Ghanéen(['AS Monaco', 'Lyngby Boldklub', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 26 Buts, 10 Passes Décisives, 55 % de Tacles Réussis, 73 Cartons Jaunes, 34 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 16 Millions d'Euro à 33 ans au Lyngby Boldklub 
+ - Trophées : 1 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+202 : Antonis Markou, le Aillier Gauche Grec(['Olympiakos']), Stats carrière : 
+ - 1 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 5 Buts, 2 Passes Décisives, 3 Cartons Jaunes, 1 Cartons Rouges 
+ - 3 Millions d'Euro à 22 
+ - Prime : 15 Millions d'Euro à 21 ans au Olympiakos 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 0 Super Coupes Nationales ) 
+203 : Conor Bradley, le Latéral Droit Anglais(['Liverpool', 'SC Austria Lustenau', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 15 Buts, 38 Passes Décisives, 25 % de Tacles Réussis, 89 Cartons Jaunes, 23 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 15 Millions d'Euro à 24 ans au Liverpool 
+ - Trophées : 35 (0 Coupes du Monde + 7 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 9 Championnats + 8 Coupes Nationales + 7 UEFA Super Cup + 4 Super Coupes Nationales ) 
+204 : Tyler Morton, le Milieux Défensif Anglais(['Liverpool', 'GD Estoril Praia', 'Stal Mielec', 'FK Zhetisay', 'CF Esperança Andorra', 'Libre', 'US Concarneau', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 31 Buts, 16 Passes Décisives, 54 % de Tacles Réussis, 104 Cartons Jaunes, 35 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 14 Millions d'Euro à 27 ans au GD Estoril Praia 
+ - Trophées : 12 (0 Coupes du Monde + 2 Champions League + 0 Euro + 1 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 2 Super Coupes Nationales ) 
+205 : Andrea Belotti, le Buteur Italien(['Como', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 114 Buts, 24 Passes Décisives, 13 Cartons Jaunes, 6 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 14 Millions d'Euro à 34 ans au Como 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+206 : Raffaele Greco, le Aillier Gauche Italien(['SC Freiburg']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 62 Buts, 41 Passes Décisives, 31 Cartons Jaunes, 7 Cartons Rouges 
+ - 1 Millions d'Euro à 36 
+ - Prime : 13 Millions d'Euro à 21 ans au SC Freiburg 
+ - Trophées : 3 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 0 Super Coupes Nationales ) 
+207 : Damir Knežević, le Défenseur Centrale Colombien(['FC Barcelona', 'Sandnes Ulf']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 10 Buts, 4 Passes Décisives, 51 % de Tacles Réussis, 63 Cartons Jaunes, 22 Cartons Rouges 
+ - 2 Millions d'Euro à 29 
+ - Prime : 13 Millions d'Euro à 20 ans au FC Barcelona 
+ - Trophées : 1 (0 Coupes du Monde + 1 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+208 : Vladan Kovačević, le Gardien Bosnien(['Sporting CP', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 13 Buts, 19 Passes Décisives, 97 Clean Sheet, 52 Cartons Jaunes, 23 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 13 Millions d'Euro à 35 ans au Sporting CP 
+ - Trophées : 9 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 1 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+209 : Isaac Hayden, le Milieux Défensif Jamaïcain(['Newcastle United', 'SK Sturm Graz', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 27 Buts, 19 Passes Décisives, 62 % de Tacles Réussis, 46 Cartons Jaunes, 14 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 13 Millions d'Euro à 34 ans au Newcastle United 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+210 : John Wright, le Milieux Offensif Anglais(['Bologna', 'Lincoln City']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 1 Buts, 3 Passes Décisives, 1 Cartons Jaunes, 1 Cartons Rouges 
+ - 12 Millions d'Euro à 17 
+ - Prime : 12 Millions d'Euro à 17 ans au Lincoln City 
+ - Trophées : 1 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+211 : Carlos Cuesta, le Défenseur Centrale Colombien(['Galatasaray SK', 'FC Barcelona', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 21 Buts, 10 Passes Décisives, 62 % de Tacles Réussis, 99 Cartons Jaunes, 40 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 12 Millions d'Euro à 37 ans au FC Barcelona 
+ - Trophées : 18 (0 Coupes du Monde + 1 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 7 Championnats + 5 Coupes Nationales + 1 UEFA Super Cup + 4 Super Coupes Nationales ) 
+212 : Daniel Carvajal, le Latéral Droit Espagnol(['Real Madrid', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 11 Buts, 30 Passes Décisives, 23 % de Tacles Réussis, 58 Cartons Jaunes, 15 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 12 Millions d'Euro à 36 ans au Real Madrid 
+ - Trophées : 10 (0 Coupes du Monde + 2 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 2 Super Coupes Nationales ) 
+213 : Jair Kanhai, le Milieux Défensif Surinamais(['Olympiakos']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 2 Buts, 1 Passes Décisives, 30 % de Tacles Réussis, 4 Cartons Jaunes, 2 Cartons Rouges 
+ - 10 Millions d'Euro à 20 
+ - Prime : 10 Millions d'Euro à 20 ans au Olympiakos 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+214 : Ismaily, le Latéral Gauche Brésilien(['Lille OSC', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 6 Buts, 12 Passes Décisives, 23 % de Tacles Réussis, 35 Cartons Jaunes, 10 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 2 Millions d'Euro à 36 ans au Lille OSC 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 

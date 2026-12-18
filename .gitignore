@@ -1,0 +1,21 @@
+# Sauvegardes lourdes (trop grosses pour GitHub, > 100 Mo)
+Saves/
+*.zip
+
+# Fichiers générés par la simulation
+simulation_workdir/
+logs/
+checkpoints/
+*.pkl
+*.pkl.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Système
+Thumbs.db
+.DS_Store

@@ -1,0 +1,132 @@
+1 : Samba Kane, le Aillier Gauche Sénégalais(['Liverpool']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 2 Balon D'Or Africain 
+ - Stats : 95 Buts, 55 Passes Décisives, 31 Cartons Jaunes, 7 Cartons Rouges 
+ - 1 Millions d'Euro à 37 
+ - Prime : 37 Millions d'Euro à 29 ans au Liverpool 
+ - Trophées : 34 (0 Coupes du Monde + 8 Champions League + 1 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 7 Championnats + 8 Coupes Nationales + 7 UEFA Super Cup + 3 Super Coupes Nationales ) 
+2 : Mohamed Kouyaté, le Latéral Gauche Guinéen(['SC Freiburg', 'Villareal CF']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 35 Buts, 72 Passes Décisives, 50 % de Tacles Réussis, 45 Cartons Jaunes, 16 Cartons Rouges 
+ - 74 Millions d'Euro à 29 
+ - Prime : 74 Millions d'Euro à 29 ans au Villareal CF 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+3 : Bryan Mbeumo, le Aillier Droit Camerounais(['Brentford', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 84 Buts, 41 Passes Décisives, 27 Cartons Jaunes, 8 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 74 Millions d'Euro à 28 ans au Brentford 
+ - Trophées : 1 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 1 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+4 : Brahim Diaz, le Aillier Droit Marocain(['Real Madrid', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 99 Buts, 71 Passes Décisives, 24 Cartons Jaunes, 8 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 74 Millions d'Euro à 29 ans au Real Madrid 
+ - Trophées : 11 (0 Coupes du Monde + 2 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 1 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 2 Super Coupes Nationales ) 
+5 : Hicham Ait, le Milieux Défensif Algérien(['Anagennisi Dherynia', 'Millwall FC']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 44 Buts, 17 Passes Décisives, 82 % de Tacles Réussis, 38 Cartons Jaunes, 17 Cartons Rouges 
+ - 72 Millions d'Euro à 28 
+ - Prime : 72 Millions d'Euro à 28 ans au Millwall FC 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+6 : Nouhoum Diallo, le Latéral Gauche Malien(['VfB Stuttgart']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 28 Buts, 74 Passes Décisives, 33 % de Tacles Réussis, 58 Cartons Jaunes, 14 Cartons Rouges 
+ - 62 Millions d'Euro à 29 
+ - Prime : 62 Millions d'Euro à 29 ans au VfB Stuttgart 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 4 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+7 : Naoufel El Hannach, le Défenseur Centrale Marocain(['Paris Saint-Germain', 'Lazio', 'AC Horsens', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 44 Buts, 21 Passes Décisives, 46 % de Tacles Réussis, 109 Cartons Jaunes, 47 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 50 Millions d'Euro à 31 ans au Lazio 
+ - Trophées : 14 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 1 Europa League + 0 Europa Conference League + 6 Championnats + 3 Coupes Nationales + 1 UEFA Super Cup + 3 Super Coupes Nationales ) 
+8 : Evann Guessand, le Buteur Ivoirien(['OGC Nice', 'Arsenal', 'Libre', 'Spezia', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 209 Buts, 50 Passes Décisives, 29 Cartons Jaunes, 8 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 42 Millions d'Euro à 30 ans au Arsenal 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+9 : Soufiane Bouaziz, le Buteur Marocain(['Olympiakos', 'Le Havre AC']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 200 Buts, 48 Passes Décisives, 46 Cartons Jaunes, 22 Cartons Rouges 
+ - 1 Millions d'Euro à 35 
+ - Prime : 38 Millions d'Euro à 23 ans au Olympiakos 
+ - Trophées : 10 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 8 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+10 : Isaac Mabaya, le Latéral Droit Zimbabwéen(['Liverpool', 'Fiorentina', 'Kauno Žalgiris B', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 24 Buts, 67 Passes Décisives, 40 % de Tacles Réussis, 119 Cartons Jaunes, 39 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 38 Millions d'Euro à 29 ans au Liverpool 
+ - Trophées : 47 (0 Coupes du Monde + 9 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 11 Championnats + 12 Coupes Nationales + 9 UEFA Super Cup + 6 Super Coupes Nationales ) 
+11 : Nnamdi Chukwu, le Milieux Nigérian(['FK Krasnodar', 'AEK Athènes FC', 'FC Barcelona', 'Maccabi Netanya']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 43 Buts, 44 Passes Décisives, 641 Passes Clés, 58 Cartons Jaunes, 12 Cartons Rouges 
+ - 1 Millions d'Euro à 34 
+ - Prime : 36 Millions d'Euro à 26 ans au FC Barcelona 
+ - Trophées : 12 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 7 Championnats + 2 Coupes Nationales + 1 UEFA Super Cup + 1 Super Coupes Nationales ) 
+12 : Abdoulaye Keita, le Milieux Offensif Malien(['Juventus', 'AS Pineto Calcio']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 49 Buts, 45 Passes Décisives, 24 Cartons Jaunes, 9 Cartons Rouges 
+ - 1 Millions d'Euro à 34 
+ - Prime : 34 Millions d'Euro à 25 ans au Juventus 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+13 : Yao Koffi, le Milieux Ivoirien(['Lazio', 'FC Zürich', 'US Pianese', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 39 Buts, 37 Passes Décisives, 574 Passes Clés, 55 Cartons Jaunes, 7 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 33 Millions d'Euro à 24 ans au FC Zürich 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+14 : Ibrahim Bakayoko, le Aillier Gauche Ivoirien(['SV Werder Bremen']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 28 Buts, 16 Passes Décisives, 11 Cartons Jaunes, 2 Cartons Rouges 
+ - 5 Millions d'Euro à 22 
+ - Prime : 33 Millions d'Euro à 19 ans au SV Werder Bremen 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+15 : Magdy Hassan, le Défenseur Centrale Égyptien(['AS Monaco']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 58 Buts, 17 Passes Décisives, 58 % de Tacles Réussis, 105 Cartons Jaunes, 41 Cartons Rouges 
+ - 1 Millions d'Euro à 39 
+ - Prime : 33 Millions d'Euro à 29 ans au AS Monaco 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+16 : Thierry Diabaté, le Latéral Gauche Ivoirien(['Newcastle United', 'Cagliari', 'FK Krasnodar', 'NK Posusje', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 21 Buts, 50 Passes Décisives, 23 % de Tacles Réussis, 96 Cartons Jaunes, 30 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 28 Millions d'Euro à 24 ans au Cagliari 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+17 : José Mabunda, le Latéral Gauche Mozambicain(['Atlético Madrid', 'Eyüpspor', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 11 Buts, 36 Passes Décisives, 36 % de Tacles Réussis, 84 Cartons Jaunes, 27 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 25 Millions d'Euro à 27 ans au Eyüpspor 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+18 : Bakary Konaté, le Aillier Gauche Malien(['Southampton']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 65 Buts, 37 Passes Décisives, 19 Cartons Jaunes, 6 Cartons Rouges 
+ - 18 Millions d'Euro à 30 
+ - Prime : 23 Millions d'Euro à 29 ans au Southampton 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+19 : Hassan Hafez, le Aillier Gauche Égyptien(['SC Freiburg', 'Real Madrid', 'FK Inđija', 'Anórthosis Famagouste', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 83 Buts, 50 Passes Décisives, 29 Cartons Jaunes, 10 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 21 Millions d'Euro à 25 ans au SC Freiburg 
+ - Trophées : 9 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+20 : Saïd Benrahma, le Aillier Gauche Algérien(['Olympique Lyonnais', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 59 Buts, 37 Passes Décisives, 22 Cartons Jaunes, 6 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 21 Millions d'Euro à 29 ans au Olympique Lyonnais 
+ - Trophées : 1 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 1 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+21 : Cédric Kouassi, le Buteur Ivoirien(['Spezia']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 59 Buts, 11 Passes Décisives, 17 Cartons Jaunes, 5 Cartons Rouges 
+ - 5 Millions d'Euro à 29 
+ - Prime : 18 Millions d'Euro à 21 ans au Spezia 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+22 : Babacar Diop, le Buteur Sénégalais(['Lazio', 'Hajduk Split']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 0 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 71 Buts, 20 Passes Décisives, 31 Cartons Jaunes, 9 Cartons Rouges 
+ - 1 Millions d'Euro à 33 
+ - Prime : 13 Millions d'Euro à 24 ans au Lazio 
+ - Trophées : 5 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 

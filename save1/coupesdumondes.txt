@@ -1,0 +1,5 @@
+1 : Argentine : 5 (2 Coupes du Monde + 3 Copa America ) 
+2 : Géorgie : 2 (1 Coupes du Monde + 0 Euro + 1 Nations Leagues ) 
+3 : Gambie : 2 (1 Coupes du Monde + 1 Coupe d'Afrique des Nations ) 
+4 : Norvège : 6 (1 Coupes du Monde + 2 Euro + 3 Nations Leagues ) 
+5 : France : 3 (1 Coupes du Monde + 0 Euro + 2 Nations Leagues ) 

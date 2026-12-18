@@ -1,0 +1,120 @@
+1 : Jonas Urbig, le Gardien Allemand(['FC Bayern München', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 2 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 10 Buts, 29 Passes Décisives, 170 Clean Sheet, 47 Cartons Jaunes, 18 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 71 Millions d'Euro à 34 ans au FC Bayern München 
+ - Trophées : 10 (0 Coupes du Monde + 1 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 5 Championnats + 1 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales ) 
+2 : Henrik Haugen, le Gardien Norvégien(['Spezia', 'Paris FC']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 2 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 10 Buts, 23 Passes Décisives, 127 Clean Sheet, 62 Cartons Jaunes, 23 Cartons Rouges 
+ - 1 Millions d'Euro à 38 
+ - Prime : 48 Millions d'Euro à 34 ans au Spezia 
+ - Trophées : 10 (1 Coupes du Monde + 0 Champions League + 2 Euro + 3 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+3 : Alessio Marcaccini, le Gardien Italien(['Roma', 'Manchester United', 'Millwall FC', 'VfB Stuttgart', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 2 Team Of The Year, 2 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 9 Buts, 36 Passes Décisives, 191 Clean Sheet, 89 Cartons Jaunes, 32 Cartons Rouges 
+ - 9 Millions d'Euro au moment de sa Retraite 
+ - Prime : 43 Millions d'Euro à 34 ans au VfB Stuttgart 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+4 : Gianluigi Donnarumma, le Gardien Italien(['Paris Saint-Germain', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 8 Buts, 27 Passes Décisives, 157 Clean Sheet, 23 Cartons Jaunes, 9 Cartons Rouges 
+ - 54 Millions d'Euro au moment de sa Retraite 
+ - Prime : 100 Millions d'Euro à 35 ans au Paris Saint-Germain 
+ - Trophées : 9 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 6 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales ) 
+5 : Radoslaw Majecki, le Gardien Polonais(['AS Monaco', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 15 Buts, 34 Passes Décisives, 156 Clean Sheet, 37 Cartons Jaunes, 17 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 88 Millions d'Euro à 33 ans au AS Monaco 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+6 : Mateusz Szymański, le Gardien Polonais(['Bologna', 'Libre', 'Borussia Mönchengladbach']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 24 Buts, 32 Passes Décisives, 176 Clean Sheet, 65 Cartons Jaunes, 23 Cartons Rouges 
+ - 22 Millions d'Euro à 40 
+ - Prime : 84 Millions d'Euro à 31 ans au Bologna 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 1 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+7 : Jack Porter, le Gardien Anglais(['Arsenal', 'Southampton', 'Newcastle United', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 11 Buts, 44 Passes Décisives, 227 Clean Sheet, 76 Cartons Jaunes, 34 Cartons Rouges 
+ - 23 Millions d'Euro au moment de sa Retraite 
+ - Prime : 69 Millions d'Euro à 29 ans au Arsenal 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Euro + 1 Nations Leagues + 1 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+8 : Hyeon-joon Yoo, le Gardien Coréen(['Fiorentina']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 1 UEFA Man of the Year, 
+ - Stats : 2 Buts, 14 Passes Décisives, 81 Clean Sheet, 8 Cartons Jaunes, 7 Cartons Rouges 
+ - 57 Millions d'Euro à 22 
+ - Prime : 57 Millions d'Euro à 22 ans au Fiorentina 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 2 Coupe d'Asie des Nations + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+9 : Nicola Rossi, le Gardien Italien(['Sheffield United']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 10 Buts, 21 Passes Décisives, 98 Clean Sheet, 31 Cartons Jaunes, 16 Cartons Rouges 
+ - 40 Millions d'Euro à 29 
+ - Prime : 52 Millions d'Euro à 21 ans au Sheffield United 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+10 : Helmut Schmidt, le Gardien Allemand(['SV Werder Bremen', 'Lazio', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 6 Buts, 21 Passes Décisives, 135 Clean Sheet, 55 Cartons Jaunes, 20 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 44 Millions d'Euro à 31 ans au Lazio 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 4 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+11 : Nabil Al-Nassir, le Gardien Iraquien(['Lazio']), Stats carrière : 
+ - 0 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 8 Buts, 18 Passes Décisives, 111 Clean Sheet, 49 Cartons Jaunes, 24 Cartons Rouges 
+ - 43 Millions d'Euro à 30 
+ - Prime : 43 Millions d'Euro à 30 ans au Lazio 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Asie des Nations + 0 Europa League + 0 Europa Conference League + 4 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+12 : Peter Pule, le Gardien Salomonien(['Atlético Madrid', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 11 Buts, 17 Passes Décisives, 126 Clean Sheet, 74 Cartons Jaunes, 28 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 38 Millions d'Euro à 30 ans au Atlético Madrid 
+ - Trophées : 8 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Océanie + 0 Europa League + 0 Europa Conference League + 3 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+13 : Christos Margaritis, le Gardien Grec(['Lions Gibraltar', 'FF Jaro', 'TSG 1899 Hoffenheim']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 1 UEFA Man of the Year, 
+ - Stats : 10 Buts, 11 Passes Décisives, 88 Clean Sheet, 52 Cartons Jaunes, 25 Cartons Rouges 
+ - 11 Millions d'Euro à 31 
+ - Prime : 37 Millions d'Euro à 29 ans au TSG 1899 Hoffenheim 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+14 : Louis Mouquet, le Gardien Portugais(['Paris Saint-Germain', 'SL Benfica', 'FC Graffin Vlašim', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 13 Buts, 29 Passes Décisives, 147 Clean Sheet, 69 Cartons Jaunes, 23 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 33 Millions d'Euro à 34 ans au SL Benfica 
+ - Trophées : 17 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 3 Championnats + 7 Coupes Nationales + 1 UEFA Super Cup + 6 Super Coupes Nationales ) 
+15 : Alessio Furlanetto, le Gardien Italien(['Lazio', 'Suspendu', 'Lecce', 'Stade Malherbe Caen', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 14 Buts, 24 Passes Décisives, 131 Clean Sheet, 49 Cartons Jaunes, 19 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 32 Millions d'Euro à 24 ans au Lazio 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 1 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+16 : Noah Davis, le Gardien Américain(['1. FC Kaiserslautern']), Stats carrière : 
+ - 1 Balon D'Or, 1 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 1 Buts, 7 Passes Décisives, 38 Clean Sheet, 10 Cartons Jaunes, 4 Cartons Rouges 
+ - 30 Millions d'Euro à 24 
+ - Prime : 30 Millions d'Euro à 24 ans au 1. FC Kaiserslautern 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+17 : Konstantinos Tzolakis, le Gardien Grec(['Olympiakos', 'Anórthosis Famagouste', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 1 UEFA Man of the Year, 
+ - Stats : 19 Buts, 20 Passes Décisives, 102 Clean Sheet, 74 Cartons Jaunes, 26 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 29 Millions d'Euro à 31 ans au Olympiakos 
+ - Trophées : 18 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 13 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+18 : Héctor Martínez, le Gardien Vénézuélien(['Fiorentina']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 1 Buts, 3 Passes Décisives, 17 Clean Sheet, 5 Cartons Jaunes, 3 Cartons Rouges 
+ - 22 Millions d'Euro à 23 
+ - Prime : 22 Millions d'Euro à 23 ans au Fiorentina 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+19 : Mark Potočnik, le Gardien Slovène(['Atlético Madrid', 'FC Argeș Pitești', 'FC Metaloglobus București', 'Dordrecht']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 7 Buts, 19 Passes Décisives, 69 Clean Sheet, 70 Cartons Jaunes, 26 Cartons Rouges 
+ - 6 Millions d'Euro à 33 
+ - Prime : 18 Millions d'Euro à 22 ans au Atlético Madrid 
+ - Trophées : 7 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+20 : Vladan Kovačević, le Gardien Bosnien(['Sporting CP', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Trophées Yashin, 0 UEFA Man of the Year, 
+ - Stats : 13 Buts, 19 Passes Décisives, 97 Clean Sheet, 52 Cartons Jaunes, 23 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 13 Millions d'Euro à 35 ans au Sporting CP 
+ - Trophées : 9 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 1 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 

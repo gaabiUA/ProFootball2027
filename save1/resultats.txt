@@ -1,0 +1,593 @@
+1 : Liverpool : 48 (10 Champions League + 0 Europa League + 0 Europa Conference League + 11 Championnats + 13 Coupes Nationales + 9 UEFA Super Cup + 5 Super Coupes Nationales 
+2 : FC Barcelona : 33 (3 Champions League + 0 Europa League + 0 Europa Conference League + 16 Championnats + 6 Coupes Nationales + 3 UEFA Super Cup + 5 Super Coupes Nationales 
+3 : Olympiakos : 30 (2 Champions League + 0 Europa League + 0 Europa Conference League + 19 Championnats + 7 Coupes Nationales + 2 UEFA Super Cup + 0 Super Coupes Nationales 
+4 : Real Madrid : 11 (2 Champions League + 0 Europa League + 1 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 2 Super Coupes Nationales 
+5 : FC Lausanne-Sport : 21 (1 Champions League + 1 Europa League + 1 Europa Conference League + 12 Championnats + 4 Coupes Nationales + 2 UEFA Super Cup + 0 Super Coupes Nationales 
+6 : Viktoria Plzen : 18 (1 Champions League + 0 Europa League + 0 Europa Conference League + 13 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+7 : Millwall FC : 21 (1 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 8 Coupes Nationales + 1 UEFA Super Cup + 6 Super Coupes Nationales 
+8 : FC Bayern München : 10 (1 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 1 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales 
+9 : SC Freiburg : 9 (1 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales 
+10 : Rangers FC : 35 (0 Champions League + 2 Europa League + 1 Europa Conference League + 16 Championnats + 16 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+11 : Bayer 04 Leverkusen : 4 (1 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 0 Super Coupes Nationales 
+12 : Hapoël Beer-Sheva : 17 (0 Champions League + 0 Europa League + 0 Europa Conference League + 13 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+13 : Brondby IF : 19 (0 Champions League + 1 Europa League + 0 Europa Conference League + 12 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+14 : Royal Charleroi SC : 21 (0 Champions League + 0 Europa League + 0 Europa Conference League + 14 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+15 : Paris Saint-Germain : 10 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales 
+16 : Lazio : 11 (0 Champions League + 1 Europa League + 1 Europa Conference League + 5 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+17 : FK Austria Wien : 15 (0 Champions League + 0 Europa League + 0 Europa Conference League + 13 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+18 : NK Olimpija Ljubljana : 28 (0 Champions League + 2 Europa League + 2 Europa Conference League + 18 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+19 : FK Spartak Moscou : 19 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 9 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+20 : Lech Poznan : 20 (0 Champions League + 0 Europa League + 0 Europa Conference League + 10 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+21 : FK Dynamo Moscou : 25 (0 Champions League + 0 Europa League + 0 Europa Conference League + 6 Championnats + 11 Coupes Nationales + 0 UEFA Super Cup + 8 Super Coupes Nationales 
+22 : Moreirense FC : 25 (0 Champions League + 1 Europa League + 0 Europa Conference League + 6 Championnats + 11 Coupes Nationales + 0 UEFA Super Cup + 7 Super Coupes Nationales 
+23 : AC Horsens : 15 (0 Champions League + 0 Europa League + 0 Europa Conference League + 10 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+24 : VfB Stuttgart : 9 (0 Champions League + 0 Europa League + 1 Europa Conference League + 5 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+25 : Maccabi Tel Aviv FC : 19 (0 Champions League + 0 Europa League + 1 Europa Conference League + 6 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 6 Super Coupes Nationales 
+26 : Maccabi Haïfa FC : 26 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 15 Coupes Nationales + 0 UEFA Super Cup + 7 Super Coupes Nationales 
+27 : Dinamo Zagreb : 18 (0 Champions League + 0 Europa League + 0 Europa Conference League + 12 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+28 : HNK Rijeka : 18 (0 Champions League + 0 Europa League + 0 Europa Conference League + 10 Championnats + 8 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+29 : SL Benfica : 21 (0 Champions League + 0 Europa League + 0 Europa Conference League + 6 Championnats + 9 Coupes Nationales + 0 UEFA Super Cup + 6 Super Coupes Nationales 
+30 : Galatasaray SK : 17 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+31 : Seinäjoen Jalkapallokerho : 27 (0 Champions League + 0 Europa League + 0 Europa Conference League + 15 Championnats + 12 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+32 : Pen-y-Bont : 27 (0 Champions League + 0 Europa League + 0 Europa Conference League + 17 Championnats + 10 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+33 : Juventus : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+34 : Sporting CP : 17 (0 Champions League + 1 Europa League + 1 Europa Conference League + 2 Championnats + 10 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+35 : Atalanta : 6 (0 Champions League + 1 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+36 : Sparta Prague : 13 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+37 : Shamrock Rovers FC : 37 (0 Champions League + 0 Europa League + 0 Europa Conference League + 15 Championnats + 9 Coupes Nationales + 0 UEFA Super Cup + 13 Super Coupes Nationales 
+38 : FC Zürich : 10 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+39 : Fiorentina : 14 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+40 : Paphos FC : 21 (0 Champions League + 1 Europa League + 0 Europa Conference League + 14 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+41 : Bologna : 6 (0 Champions League + 1 Europa League + 1 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+42 : Atlético Madrid : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+43 : Zira FK : 20 (0 Champions League + 0 Europa League + 0 Europa Conference League + 12 Championnats + 8 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+44 : JK Nõmme Kalju : 43 (0 Champions League + 0 Europa League + 0 Europa Conference League + 18 Championnats + 11 Coupes Nationales + 0 UEFA Super Cup + 14 Super Coupes Nationales 
+45 : FC Twente : 12 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+46 : Levski Sofia : 25 (0 Champions League + 0 Europa League + 0 Europa Conference League + 11 Championnats + 8 Coupes Nationales + 0 UEFA Super Cup + 6 Super Coupes Nationales 
+47 : AS Monaco : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+48 : Spezia : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+49 : Montpellier HSC : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+50 : FC Karpaty Lviv : 10 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+51 : Dynamo Kyiv : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 6 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+52 : Tondela : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+53 : Alanyaspor : 12 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+54 : SC Heerenveen : 12 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+55 : Paris FC : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+56 : De Graafschap : 11 (0 Champions League + 0 Europa League + 1 Europa Conference League + 4 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+57 : PSV : 12 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+58 : RSC Anderlecht : 13 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+59 : RC Deportivo de la Coruna : 7 (0 Champions League + 1 Europa League + 1 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+60 : Molde FK : 10 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+61 : FK Krasnodar : 14 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 8 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+62 : Lincoln Red Imps : 29 (0 Champions League + 0 Europa League + 0 Europa Conference League + 9 Championnats + 7 Coupes Nationales + 0 UEFA Super Cup + 13 Super Coupes Nationales 
+63 : TSG 1899 Hoffenheim : 10 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+64 : PEC Zwolle : 13 (0 Champions League + 0 Europa League + 1 Europa Conference League + 3 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+65 : Sabah FC : 16 (0 Champions League + 0 Europa League + 0 Europa Conference League + 10 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+66 : FCSB : 23 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 8 Coupes Nationales + 0 UEFA Super Cup + 8 Super Coupes Nationales 
+67 : RB Leipzig : 3 (0 Champions League + 1 Europa League + 1 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+68 : Kilmarnock : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+69 : SV Werder Bremen : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+70 : Radnik Bijeljina : 20 (0 Champions League + 1 Europa League + 1 Europa Conference League + 12 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+71 : Sheffield United : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+72 : Mjøndalen IF Fotball : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+73 : Fenerbahçe SK : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+74 : CFR Cluj : 20 (0 Champions League + 0 Europa League + 0 Europa Conference League + 9 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 6 Super Coupes Nationales 
+75 : Viking FK : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+76 : Como : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+77 : Southampton : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+78 : FC Spartak Trnava : 14 (0 Champions League + 0 Europa League + 0 Europa Conference League + 12 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+79 : Rosenborg BK : 12 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+80 : NK Veres Rivne : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+81 : 1. FC Kaiserslautern : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+82 : FC Sochaux-Montbéliard : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+83 : Inter Milan : 10 (0 Champions League + 0 Europa League + 1 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+84 : Kuopion Palloseura : 13 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 10 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+85 : Drogheda United : 16 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+86 : Nottingham Forest : 3 (0 Champions League + 2 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+87 : Tchornomorets Odessa : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+88 : Ferencváros TC : 11 (0 Champions League + 0 Europa League + 0 Europa Conference League + 11 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+89 : FC Porto : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+90 : MŠK Žilina : 11 (0 Champions League + 0 Europa League + 0 Europa Conference League + 6 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+91 : AEK Athènes FC : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+92 : FK Rostov : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+93 : Gornik Zabrze : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+94 : FC Winterthur : 5 (0 Champions League + 0 Europa League + 1 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+95 : SV Ried : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+96 : Rapid Bucuresti : 14 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+97 : Manchester City : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+98 : St Josephs : 12 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+99 : SK Austria Klagenfurt : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+100 : Lillestrom SK : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+101 : FK Spartak Varna : 13 (0 Champions League + 0 Europa League + 0 Europa Conference League + 8 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+102 : Konyaspor : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+103 : FK Tchernomorets Novorossiisk : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+104 : Zénith Saint-Pétersbourg : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+105 : B36 Tórshavn : 37 (0 Champions League + 0 Europa League + 0 Europa Conference League + 18 Championnats + 9 Coupes Nationales + 0 UEFA Super Cup + 10 Super Coupes Nationales 
+106 : IF Vestri : 13 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+107 : Lille OSC : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+108 : Pogon Szczecin : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+109 : NK Maribor : 15 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 6 Super Coupes Nationales 
+110 : F91 Dudelange : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+111 : Newcastle United : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+112 : FK Jablonec : 14 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 7 Super Coupes Nationales 
+113 : Vorskla Poltava : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+114 : Bodrumspor : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+115 : CSKA Moscou : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+116 : Union Titus Pétange : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 6 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+117 : Slask Wroclaw : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+118 : Arsenal : 3 (0 Champions League + 1 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+119 : Club Brugge KV : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+120 : Slavia Prague : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+121 : Celtic : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+122 : ŠK Slovan Bratislava : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+123 : Shakhtar Donetsk : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+124 : Vaasan Palloseura : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 8 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+125 : FK RFS : 30 (0 Champions League + 0 Europa League + 0 Europa Conference League + 13 Championnats + 8 Coupes Nationales + 0 UEFA Super Cup + 9 Super Coupes Nationales 
+126 : OFK Belgrade : 14 (0 Champions League + 0 Europa League + 0 Europa Conference League + 6 Championnats + 8 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+127 : OFK Petrovac : 12 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 8 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+128 : Differdange 03 : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+129 : Penya Encarnada Andorra : 32 (0 Champions League + 0 Europa League + 0 Europa Conference League + 14 Championnats + 8 Coupes Nationales + 0 UEFA Super Cup + 10 Super Coupes Nationales 
+130 : Stade Brestois 29 : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+131 : Briton Ferry Llansawel A.F.C. : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+132 : Hannover 96 : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+133 : Sporting Clube de Braga : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+134 : LASK Linz : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+135 : Budućnost Podgorica : 21 (0 Champions League + 0 Europa League + 0 Europa Conference League + 14 Championnats + 7 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+136 : Dinamo Batoumi : 22 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 7 Coupes Nationales + 0 UEFA Super Cup + 8 Super Coupes Nationales 
+137 : Kryvbass Kryvyï Rih : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+138 : Sarpsborg 08 FF : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+139 : Partizani Tirana : 26 (0 Champions League + 0 Europa League + 0 Europa Conference League + 10 Championnats + 7 Coupes Nationales + 0 UEFA Super Cup + 9 Super Coupes Nationales 
+140 : Aris Limassol : 11 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+141 : FC Lorient : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+142 : Villareal CF : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+143 : AS Saint-Étienne : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+144 : Wolverhampton Wanderers : 2 (0 Champions League + 1 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+145 : KV Kortrijk : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+146 : Caykur Rizespor : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+147 : Olympique Lyonnais : 1 (0 Champions League + 1 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+148 : FK Bodo/Glimt : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+149 : BSC Young Boys : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+150 : Qarabag FK : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+151 : FC Santa Coloma : 13 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+152 : Rayo Vallecano : 1 (0 Champions League + 1 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+153 : AFC Bournemouth : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+154 : FH Hafnarfjörður : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+155 : Brentford : 1 (0 Champions League + 1 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+156 : Wolfsberger AC : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+157 : Maccabi Netanya : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+158 : Breidablik UBK : 10 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+159 : AEK Larnaca : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+160 : Harland & Wolff Welders : 16 (0 Champions League + 0 Europa League + 0 Europa Conference League + 9 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+161 : FC Ilves : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+162 : FC Noah : 17 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+163 : Kozármisleny SE : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+164 : Widzew Lodz : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+165 : Nogometno Društvo Slovan : 11 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+166 : Nyíregyháza Spartacus FC : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 6 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+167 : AS Nancy Lorraine : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+168 : Lincoln City : 1 (0 Champions League + 1 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+169 : Aarhus Gymnastikforening : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+170 : Dundee United FC : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+171 : Lokomotiv Moscou : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+172 : FC Ararat-Armenia : 17 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+173 : FC Flora Tallinn : 11 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+174 : RCD Mallorca : 5 (0 Champions League + 0 Europa League + 1 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+175 : Borussia Dortmund : 4 (0 Champions League + 0 Europa League + 1 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+176 : Panathinaïkós : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+177 : SK Rapid : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+178 : Željezničar Sarajevo : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+179 : Sileks Kratovo : 14 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 6 Super Coupes Nationales 
+180 : IFK Göteborg : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+181 : Kauno Žalgiris : 13 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 6 Super Coupes Nationales 
+182 : MTK Budapest FC : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+183 : EB/Streymur : 14 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 6 Super Coupes Nationales 
+184 : Real Sociedad : 4 (0 Champions League + 0 Europa League + 1 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+185 : Vålerenga Fotball : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+186 : Puskás Akadémia FC : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+187 : FF Jaro : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+188 : KR Reykjavik : 10 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+189 : Cracovia : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+190 : Énosis Néon Paralímni : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+191 : CSF Spartanii Sportul : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+192 : Ross County FC : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+193 : FK Železiarne Podbrezová : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+194 : ÍA Akranes : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+195 : UD Leiria : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+196 : Borac Čačak : 20 (0 Champions League + 0 Europa League + 0 Europa Conference League + 10 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+197 : Javor Ivanjica : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+198 : PAE Astéras Trípolis : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+199 : US Hostert : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+200 : Queens Park FC : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+201 : Cambuur : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+202 : Rakow Czestochowa : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+203 : Ludogorets Razgrad : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+204 : Yelimay Semey : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+205 : KF Ferizaj : 14 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+206 : Malmö FF : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+207 : Mjällby AIF : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+208 : Partizan Belgrade : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+209 : FC Džiugas : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+210 : Associazione Calcio Virtus : 23 (0 Champions League + 0 Europa League + 0 Europa Conference League + 14 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+211 : Paide Linnameeskond : 11 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+212 : FC Basel 1893 : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+213 : Kaysar Kyzylorda : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+214 : KF Drita : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+215 : Isloch Minsk Raion : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+216 : Derry City FC : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+217 : Sliema Wanderers : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+218 : KRC Genk : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+219 : Víkingur Reykjavik : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+220 : Makslajn Viciebsk : 15 (0 Champions League + 0 Europa League + 0 Europa Conference League + 8 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+221 : Riga FC : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+222 : FCI Levadia Tallinn : 15 (0 Champions League + 0 Europa League + 0 Europa Conference League + 10 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+223 : Hapoël Haïfa : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+224 : FC St.Gallen 1879 : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+225 : APOEL FC : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+226 : KV Mechelen : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+227 : FC Baník Ostrava : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+228 : Shirak FC : 17 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 6 Super Coupes Nationales 
+229 : AC Libertas : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+230 : Fram Reykjavik : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+231 : Real Valladolid CF : 3 (0 Champions League + 0 Europa League + 1 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+232 : FC Haka Valkeakoski : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+233 : 1. FC Union Berlin : 3 (0 Champions League + 0 Europa League + 1 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+234 : FK Kukës : 13 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+235 : SKN Sankt Pölten : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+236 : Feyenoord : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+237 : Viborg FF : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+238 : Hapoel Jerusalem FC : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+239 : Újpest FC : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+240 : GOŠK Gabela : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+241 : Racing FC Union Luxembourg : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+242 : Progrès Niederkorn : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+243 : FC Zimbru Chișinău : 13 (0 Champions League + 0 Europa League + 0 Europa Conference League + 6 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+244 : FK Minsk : 17 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 7 Super Coupes Nationales 
+245 : Birkirkara FC : 11 (0 Champions League + 0 Europa League + 0 Europa Conference League + 6 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+246 : FK Shkëndija : 14 (0 Champions League + 0 Europa League + 0 Europa Conference League + 6 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+247 : Linfield FC : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+248 : Larne FC : 14 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+249 : The New Saints : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+250 : Folgore Falciano Calcio : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+251 : SC Faetano : 11 (0 Champions League + 0 Europa League + 0 Europa Conference League + 6 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+252 : Ordabasy Chimkent : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+253 : FC Pyunik : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+254 : Mladost Lučani : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+255 : Debreceni VSC : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+256 : CSKA Sofia : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+257 : Anórthosis Famagouste : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+258 : Hajduk Split : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+259 : Slavia Mazyr : 12 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+260 : Struga Trim-Lum : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+261 : Slaven Belupo : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+262 : TB Tvøroyri : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+263 : AS Jeunesse d'Esch : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+264 : Motor Lublin : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+265 : NK Celje : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+266 : Anderlecht Réserve : 1 (0 Champions League + 0 Europa League + 1 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+267 : Atromitos FC : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+268 : Tcherno More Varna : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+269 : FC Urartu : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+270 : ÍB Vestmannaeyja : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+271 : FC Ostrovets : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+272 : FK Banga : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+273 : Unió Esportiva Santa Coloma : 13 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+274 : KAA Gent : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+275 : Hammarby IF : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+276 : HŠK Zrinjski Mostar : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+277 : Tre Penne : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+278 : Radnički Sremska Mitrovica : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+279 : UNA Strassen : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+280 : St. Mirren : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+281 : Royal Antwerp FC : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+282 : Legia Warszawa : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+283 : GKS Katovice : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+284 : Grasshopper Club Zürich : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+285 : Kolos Kovalivka : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+286 : Milsami Orhei : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+287 : Sheriff Tiraspol : 14 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+288 : Atlètic Club Escaldes : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+289 : BFC Daugavpils : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+290 : Hibernians FC : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+291 : Dungannon Swifts : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+292 : FC Kuressaare : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+293 : Valencia CF : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+294 : FC Copenhague : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+295 : Apollon Limassol FC : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+296 : CS Petrocub Hîncești : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+297 : METTA/Latvijas Universitāte : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+298 : FS Jelgava : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+299 : FC Hegelmann : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+300 : Dundee FC : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+301 : NŠ Mura : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+302 : FC Inter Turku : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+303 : Teuta Durrës : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+304 : Dečić Tuzi : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+305 : FC Iberia 1999 : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+306 : FC Pristina : 15 (0 Champions League + 0 Europa League + 0 Europa Conference League + 10 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+307 : Naxxar Lions : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+308 : Aston Villa : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+309 : OGC Nice : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+310 : PFK Turan Tovuz : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+311 : Beroe Stara Zagora : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+312 : Jetyssou Taldykourgan : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+313 : AIK Fotboll : 15 (0 Champions League + 0 Europa League + 0 Europa Conference League + 13 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+314 : FK Tauras Tauragė : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+315 : Botev Plovdiv : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+316 : UTA Arad : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+317 : Mosta FC : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+318 : KF Shkupi : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+319 : Crusaders FC : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+320 : Dainava Alytus : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+321 : Borussia Mönchengladbach : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+322 : KFC Komárno : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+323 : Floriana FC : 21 (0 Champions League + 0 Europa League + 0 Europa Conference League + 16 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+324 : Rabotnički Skopje : 15 (0 Champions League + 0 Europa League + 0 Europa Conference League + 12 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+325 : Napredak Kruševac : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+326 : Stromsgodset IF  : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+327 : Hearts : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+328 : Swift Hesperange : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+329 : FC Floreşti : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+330 : Valur Reykjavik : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+331 : Tre Fiori : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+332 : Le Havre AC : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+333 : Győri ETO FC : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+334 : Dacia Buiucani : 17 (0 Champions League + 0 Europa League + 0 Europa Conference League + 10 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+335 : SK Rapid Wien II : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+336 : FK AS Trenčín : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+337 : La Fiorita : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+338 : FK Orenbourg : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+339 : Kaspiy Aqtaw : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+340 : KF Malisheva : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+341 : Grbalj Radanovići : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+342 : FC Suhareka : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+343 : AF Elbasani : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+344 : Makedonija GP Skopje : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+345 : Glenavon FC : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+346 : Hapoël Hadera FC : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+347 : Hapoël Ironi Kiryat Shmona : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+348 : Tobol Kostanaï : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+349 : Nioman Hrodna : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+350 : Stade de Reims : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+351 : Unirea Slobozia : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+352 : CD Leganés : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+353 : Silkeborg IF : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+354 : B36 Tórshavn II : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+355 : Besa Kavajë : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+356 : Lions Gibraltar : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+357 : FC Stade Nyonnais : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+358 : Loughgall FC : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+359 : Llanelli Town Association : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+360 : Hapoel Kfar Shalem F.C. : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+361 : Skanstes SK : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+362 : FK Atyraou : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+363 : Kek-U : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+364 : Pas de la Casa : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+365 : FC Metz : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+366 : Sligo Rovers : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+367 : Balzan FC : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+368 : IK Sirius : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+369 : Levanger FK : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+370 : Bnei Sakhnin FC : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+371 : Fulham FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+372 : Pau FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+373 : Trabzonspor : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+374 : OFI Crète : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+375 : Falkirk FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+376 : Slavia Sofia : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+377 : FC Ballkani : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+378 : Víkingur Gøta : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+379 : Borac Banja Luka : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+380 : Egnatia Rrogozhinë : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+381 : Vllaznia Shkodër : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+382 : Dinamo Minsk : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+383 : BATE Borisov : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+384 : Inter Club Escaldes : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+385 : St. Patrick FC : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+386 : FK Gostivar : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+387 : Trefelin B.G.C. : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+388 : Manchester 62 FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+389 : Famalicao : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+390 : Kampaniakos F.C. : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+391 : Jagiellonia Bialystok : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+392 : Hibernian : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+393 : NSÍ Runavík : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+394 : Pietà Hotspurs : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+395 : FK Otrant : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+396 : Dinamo Tbilissi : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+397 : Cardiff Metropolitan University : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+398 : Roma : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+399 : FC Zlín : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+400 : TSV Hartberg : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+401 : FK Astana : 11 (0 Champions League + 0 Europa League + 0 Europa Conference League + 9 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+402 : Saxan Gagauz Yeri : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+403 : TSC Bačka Topola : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+404 : Sutjeska Nikšić : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+405 : AJ Auxerre : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+406 : Erzurumspor : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+407 : SK Sturm Graz : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+408 : Paksi FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+409 : NK Bravo : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+410 : FK Aktobe : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+411 : Sheriff-2 Tiraspol : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+412 : IF Brommapojkarna : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+413 : BATE Borisov-2 : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+414 : UMF Stjarnan : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+415 : Glentoran FC : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+416 : FA Šiauliai : 20 (0 Champions League + 0 Europa League + 0 Europa Conference League + 15 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+417 : Samsunspor : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+418 : FC Nordsjælland : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+419 : Universitatea Craiova : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+420 : Ramiz Sadiku : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+421 : FK Sarajevo : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+422 : Pyunik-2 : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+423 : Naftan Novopolotsk : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+424 : Marsaxlokk FC : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+425 : Pelister Bitola : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+426 : Haverfordwest County : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+427 : Tallinna Kalev : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+428 : FC Alverca : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+429 : SK Brann : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+430 : Miedź Legnica : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+431 : FC Sion : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+432 : HNK Vukovar 1991 : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+433 : FK Nyva Ternopil : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+434 : DNŠ Primorje : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+435 : Zvijezda 09 : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+436 : IFK Norrköping : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+437 : Mornar Bar : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+438 : FK Arda Kardjali : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+439 : KF Tirana : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+440 : Coleraine FC : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+441 : AC Milan : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+442 : MFK Karviná : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+443 : Zaglebie Lubin : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+444 : Araz Nakhitchevan : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+445 : B68 Toftir : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+446 : Bylis Ballsh : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+447 : BK Häcken : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+448 : Gareji Sagarejo : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+449 : Beitar Jérusalem FC : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+450 : Opatija : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+451 : FC Košice : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+452 : FK Jenis : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+453 : FC Nantes : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+454 : RWDM : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+455 : FK Pari Nijni Novgorod : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+456 : FC Kudrivka : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+457 : Flacăra Făleşti : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+458 : Eyüpspor : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+459 : FC Admira Wacker Mödling : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+460 : Maccabi Bnei Reineh : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+461 : FK Khimki : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+462 : FK Auda : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+463 : FK Čukarički : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+464 : FK Babrungas : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+465 : FC Energie Cottbus : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+466 : Iraklis 1908 FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+467 : Blau-Weiss Linz : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+468 : HNK Šibenik : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+469 : FC Bihor Oradea : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+470 : Dinamo Tirana : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+471 : Radnički Niš : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+472 : Chelsea : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+473 : Arminia Bielefeld : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+474 : Lyngby Boldklub : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+475 : Floridsdorfer AC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+476 : Turun Palloseura : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+477 : FC Ordino : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+478 : FK Radnički 1923 : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+479 : Medipol Basaksehir FK : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+480 : Servette FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+481 : Osijek : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+482 : Akhmat Grozny : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+483 : FC Koper : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+484 : HJK Helsinki : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+485 : Drenica Skenderaj : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+486 : Široki Brijeg : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+487 : Apolonia Fier : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+488 : FC Stăuceni : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+489 : St. Patricks Athletic FC : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+490 : FK Belasica : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+491 : Lynx FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+492 : Nõmme United : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+493 : Brighton & Hove Albion : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+494 : Vasas SC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+495 : Liria Prizren : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+496 : Stupčanica Olovo : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+497 : JDFS Alberts : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+498 : Bohemian FC : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+499 : Bangor FC : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+500 : Ajax : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+501 : Bohemians 1905 : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+502 : Airdrieonians FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+503 : Diósgyőri VTK : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+504 : PFC Septemvri : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+505 : FK Livyi Bereh : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+506 : NK Radomlje : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+507 : Antalyaspor : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+508 : MFK Chrudim : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+509 : Ayr United FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+510 : FK Raven Považská Bystrica : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+511 : KF Feronikeli : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+512 : Torpedo Jodzina : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+513 : Cork City : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+514 : Manisa BBSK : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+515 : Hobro IK : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+516 : Mil-Muğan FK : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+517 : Zalaegerszeg TE FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+518 : Žalgiris Vilnius : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+519 : US Salernitana 1919 : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+520 : WIllem II : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+521 : FK Varnsdorf : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+522 : MFK Tatran Liptovský Mikuláš : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+523 : Newtown Association : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+524 : Narva Trans : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+525 : West Bromwich Albion : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+526 : MFK Vyskov : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+527 : ND Gorica : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+528 : Jippo : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+529 : Akrítas Chlórakas : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+530 : Gandzasar FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+531 : Valletta FC : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+532 : Akademija Pandev : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+533 : FK Transinvest : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+534 : Rotherham United : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+535 : FC Versailles 78 : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+536 : Odra Opole : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+537 : Jarun Zagreb : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+538 : Omónia Nicosie : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+539 : Okjetpes Kökşetaw : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+540 : Vellaznimi : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+541 : Víkingur Gøta II : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+542 : FK Tukums 2000 / TSS II : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+543 : Żurrieq FC : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+544 : Jezero Plav : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+545 : Jedinstvo Ub : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+546 : FK Panevėžys B : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+547 : 1. FC Sarrebruck : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+548 : St Johnstone FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+549 : Krylia Sovetov Samara : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+550 : FK Mynaï : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+551 : Asociația Clubul Sportiv Petrolul 52 : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+552 : KF Gjilan : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+553 : NK Travnik : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+554 : Rodange 91 : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+555 : Victoria Bardar : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+556 : GFK Tikveš : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+557 : Llandudno FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+558 : San Marino Academy : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+559 : Harju JK Laagri : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+560 : Coventry City : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+561 : Manchester United : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+562 : Pro Vercelli 1892 : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+563 : Panserraikos FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+564 : Radomiak Radom : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+565 : SV Stripfing : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+566 : Raith Rovers FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+567 : MFK Ružomberok : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+568 : Kecskeméti TE : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+569 : IFK Mariehamn : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+570 : Omónia Aradíppou : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+571 : Melita FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+572 : FK Ohrid : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+573 : Guilsfield F.C. : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+574 : San Giovanni : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+575 : Napoli : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+576 : Kaïrat Almaty : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 6 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+577 : Étoile rouge de Belgrade : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+578 : FK Sūduva : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+579 : IF Elfsborg : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+580 : Llapi Podujeve : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+581 : Novi Pazar : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+582 : NEC Nijmegen : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+583 : KÍ Klaksvík : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+584 : Athletic Club : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+585 : Budućnost Banovići : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+586 : Alashkert FC : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+587 : Akademiya Ontustik : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+588 : KF Rilindja 1974 : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+589 : Tekstilac Odžaci : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+590 : Newington FC : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+591 : Halmstads BK : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+592 : Tartu JK Welco Elekter : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+593 : Mladost Novi Sad : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 

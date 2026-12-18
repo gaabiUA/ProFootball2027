@@ -1,0 +1,6 @@
+1 : Norvège : 6 (1 Coupes du Monde + 2 Euro + 3 Nations Leagues ) 
+2 : Écosse : 2 (0 Coupes du Monde + 0 Euro + 2 Nations Leagues ) 
+3 : Angleterre : 3 (0 Coupes du Monde + 1 Euro + 2 Nations Leagues ) 
+4 : France : 3 (1 Coupes du Monde + 0 Euro + 2 Nations Leagues ) 
+5 : Géorgie : 2 (1 Coupes du Monde + 0 Euro + 1 Nations Leagues ) 
+6 : Danemark : 2 (0 Coupes du Monde + 1 Euro + 1 Nations Leagues ) 

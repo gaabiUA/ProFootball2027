@@ -1,0 +1,7 @@
+1 : FC Twente : 12 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+2 : SC Heerenveen : 12 (0 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+3 : De Graafschap : 11 (0 Champions League + 0 Europa League + 1 Europa Conference League + 4 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+4 : PSV : 12 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 5 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+5 : PEC Zwolle : 13 (0 Champions League + 0 Europa League + 1 Europa Conference League + 3 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+6 : Cambuur : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+7 : Feyenoord : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 

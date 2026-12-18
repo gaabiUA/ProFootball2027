@@ -1,0 +1,10 @@
+1 : Paris Saint-Germain : 10 (0 Champions League + 0 Europa League + 0 Europa Conference League + 7 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales 
+2 : AS Monaco : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+3 : Montpellier HSC : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+4 : Paris FC : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+5 : FC Sochaux-Montbéliard : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+6 : Lille OSC : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+7 : Stade Brestois 29 : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+8 : FC Lorient : 3 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+9 : AS Saint-Étienne : 4 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+10 : AS Nancy Lorraine : 1 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 

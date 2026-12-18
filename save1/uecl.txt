@@ -1,0 +1,22 @@
+1 : NK Olimpija Ljubljana : 28 (0 Champions League + 2 Europa League + 2 Europa Conference League + 18 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+2 : Real Madrid : 11 (2 Champions League + 0 Europa League + 1 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 2 Super Coupes Nationales 
+3 : FC Lausanne-Sport : 21 (1 Champions League + 1 Europa League + 1 Europa Conference League + 12 Championnats + 4 Coupes Nationales + 2 UEFA Super Cup + 0 Super Coupes Nationales 
+4 : Rangers FC : 35 (0 Champions League + 2 Europa League + 1 Europa Conference League + 16 Championnats + 16 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+5 : Lazio : 11 (0 Champions League + 1 Europa League + 1 Europa Conference League + 5 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+6 : VfB Stuttgart : 9 (0 Champions League + 0 Europa League + 1 Europa Conference League + 5 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+7 : Maccabi Tel Aviv FC : 19 (0 Champions League + 0 Europa League + 1 Europa Conference League + 6 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 6 Super Coupes Nationales 
+8 : Sporting CP : 17 (0 Champions League + 1 Europa League + 1 Europa Conference League + 2 Championnats + 10 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+9 : Bologna : 6 (0 Champions League + 1 Europa League + 1 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+10 : De Graafschap : 11 (0 Champions League + 0 Europa League + 1 Europa Conference League + 4 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+11 : RC Deportivo de la Coruna : 7 (0 Champions League + 1 Europa League + 1 Europa Conference League + 1 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+12 : PEC Zwolle : 13 (0 Champions League + 0 Europa League + 1 Europa Conference League + 3 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+13 : RB Leipzig : 3 (0 Champions League + 1 Europa League + 1 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+14 : Radnik Bijeljina : 20 (0 Champions League + 1 Europa League + 1 Europa Conference League + 12 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+15 : Inter Milan : 10 (0 Champions League + 0 Europa League + 1 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+16 : FC Winterthur : 5 (0 Champions League + 0 Europa League + 1 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 
+17 : RCD Mallorca : 5 (0 Champions League + 0 Europa League + 1 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+18 : Borussia Dortmund : 4 (0 Champions League + 0 Europa League + 1 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+19 : Real Sociedad : 4 (0 Champions League + 0 Europa League + 1 Europa Conference League + 0 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+20 : Real Valladolid CF : 3 (0 Champions League + 0 Europa League + 1 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+21 : 1. FC Union Berlin : 3 (0 Champions League + 0 Europa League + 1 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+22 : Anderlecht Réserve : 1 (0 Champions League + 0 Europa League + 1 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales 

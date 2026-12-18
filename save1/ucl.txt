@@ -1,0 +1,10 @@
+1 : Liverpool : 48 (10 Champions League + 0 Europa League + 0 Europa Conference League + 11 Championnats + 13 Coupes Nationales + 9 UEFA Super Cup + 5 Super Coupes Nationales 
+2 : FC Barcelona : 33 (3 Champions League + 0 Europa League + 0 Europa Conference League + 16 Championnats + 6 Coupes Nationales + 3 UEFA Super Cup + 5 Super Coupes Nationales 
+3 : Olympiakos : 30 (2 Champions League + 0 Europa League + 0 Europa Conference League + 19 Championnats + 7 Coupes Nationales + 2 UEFA Super Cup + 0 Super Coupes Nationales 
+4 : Real Madrid : 11 (2 Champions League + 0 Europa League + 1 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 2 UEFA Super Cup + 2 Super Coupes Nationales 
+5 : FC Lausanne-Sport : 21 (1 Champions League + 1 Europa League + 1 Europa Conference League + 12 Championnats + 4 Coupes Nationales + 2 UEFA Super Cup + 0 Super Coupes Nationales 
+6 : Viktoria Plzen : 18 (1 Champions League + 0 Europa League + 0 Europa Conference League + 13 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+7 : Millwall FC : 21 (1 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 8 Coupes Nationales + 1 UEFA Super Cup + 6 Super Coupes Nationales 
+8 : FC Bayern München : 10 (1 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 1 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales 
+9 : SC Freiburg : 9 (1 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 1 UEFA Super Cup + 2 Super Coupes Nationales 
+10 : Bayer 04 Leverkusen : 4 (1 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 0 Coupes Nationales + 1 UEFA Super Cup + 0 Super Coupes Nationales 

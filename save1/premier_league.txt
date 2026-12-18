@@ -1,0 +1,7 @@
+1 : Liverpool : 48 (10 Champions League + 0 Europa League + 0 Europa Conference League + 11 Championnats + 13 Coupes Nationales + 9 UEFA Super Cup + 5 Super Coupes Nationales 
+2 : Millwall FC : 21 (1 Champions League + 0 Europa League + 0 Europa Conference League + 5 Championnats + 8 Coupes Nationales + 1 UEFA Super Cup + 6 Super Coupes Nationales 
+3 : Sheffield United : 9 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 
+4 : Southampton : 6 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+5 : Manchester City : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+6 : Newcastle United : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+7 : AFC Bournemouth : 2 (0 Champions League + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 

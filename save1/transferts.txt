@@ -1,0 +1,332 @@
+1 : Maxime Gibeaud de FC Bayern München à Liverpool pour 342 Millions d'Euros 
+2 : Lamine Yamal de FC Barcelona à Liverpool pour 261 Millions d'Euros 
+3 : Vinicius Junior de Real Madrid à FC Barcelona pour 241 Millions d'Euros 
+4 : Jude Bellingham de Real Madrid à Liverpool pour 240 Millions d'Euros 
+5 : Erling Haaland de Manchester City à FC Barcelona pour 226 Millions d'Euros 
+6 : Vinicius Junior de FC Barcelona à Liverpool pour 201 Millions d'Euros 
+7 : Bukayo Saka de Arsenal à Real Madrid pour 165 Millions d'Euros 
+8 : Jamal Musiala de FC Bayern München à Sheffield United pour 158 Millions d'Euros 
+9 : Phil Foden de Manchester City à Atlético Madrid pour 148 Millions d'Euros 
+10 : Moisés Caicedo de Manchester City à Juventus pour 131 Millions d'Euros 
+11 : Moisés Caicedo de Juventus à SC Freiburg pour 116 Millions d'Euros 
+12 : Warren Zaïre-Emery de FC Bayern München à FC Barcelona pour 105 Millions d'Euros 
+13 : Martin Odegaard de Arsenal à Olympiakos pour 104 Millions d'Euros 
+14 : Michael Olise de Juventus à VfB Stuttgart pour 101 Millions d'Euros 
+15 : Jeremie Frimpong de Bayer 04 Leverkusen à SC Freiburg pour 97 Millions d'Euros 
+16 : Michael Olise de FC Bayern München à SC Freiburg pour 94 Millions d'Euros 
+17 : Enzo Fernandez de Chelsea à Manchester City pour 86 Millions d'Euros 
+18 : Rafael Leao de AC Milan à Aston Villa pour 83 Millions d'Euros 
+19 : Paolo Bruno de Inter Milan à Rangers FC pour 83 Millions d'Euros 
+20 : João Pedro de SC Freiburg à Sheffield United pour 82 Millions d'Euros 
+21 : Yuki Kato de Maccabi Tel Aviv FC à FC Bayern München pour 82 Millions d'Euros 
+22 : Kobbie Mainoo de Manchester United à Lazio pour 81 Millions d'Euros 
+23 : Raphinha de FC Barcelona à Atalanta pour 78 Millions d'Euros 
+24 : Maghnes Akliouche de AS Monaco à Atlético Madrid pour 78 Millions d'Euros 
+25 : Joseph Pule de Fiorentina à 1. FC Kaiserslautern pour 77 Millions d'Euros 
+26 : Ousmane Dembélé de Paris Saint-Germain à Eintracht Frankfurt pour 74 Millions d'Euros 
+27 : Dominik Szoboszlai de Liverpool à Newcastle United pour 72 Millions d'Euros 
+28 : Sandro Tonali de Newcastle United à FC Barcelona pour 71 Millions d'Euros 
+29 : Nico Williams de Athletic Club à Lazio pour 70 Millions d'Euros 
+30 : Sho Nakamura de FC Lausanne-Sport à Roma pour 70 Millions d'Euros 
+31 : Stepan Harutyunyan de Newcastle United à RC Deportivo de la Coruna pour 70 Millions d'Euros 
+32 : Charles Thomas de FC Barcelona à Lazio pour 69 Millions d'Euros 
+33 : Luis Diaz de Liverpool à Bayer 04 Leverkusen pour 68 Millions d'Euros 
+34 : Javi Rodríguez de Napoli à Juventus pour 68 Millions d'Euros 
+35 : William Saliba de Lazio à Como pour 66 Millions d'Euros 
+36 : Yunus Musah de SL Benfica à Villareal CF pour 66 Millions d'Euros 
+37 : Bradley Barcola de Paris Saint-Germain à FC Bayern München pour 65 Millions d'Euros 
+38 : Omar Marmoush de Paphos FC à Olympiakos pour 64 Millions d'Euros 
+39 : Bradley Barcola de FC Bayern München à Wrexham AFC pour 64 Millions d'Euros 
+40 : Francisco Gonzalez de Atlético Madrid à VfB Stuttgart pour 64 Millions d'Euros 
+41 : Ousmane Dembélé de Eintracht Frankfurt à VfB Stuttgart pour 63 Millions d'Euros 
+42 : Wilfried Singo de Bayer 04 Leverkusen à Sporting CP pour 63 Millions d'Euros 
+43 : Karim Adeyemi de Borussia Dortmund à FC Barcelona pour 63 Millions d'Euros 
+44 : Wilfried Singo de AS Monaco à Bayer 04 Leverkusen pour 62 Millions d'Euros 
+45 : Samuel Mbangula de Juventus à VfB Stuttgart pour 62 Millions d'Euros 
+46 : Vaiana Tetaï de KV Mechelen à 1. FC Kaiserslautern pour 61 Millions d'Euros 
+47 : Curtis Jones de Liverpool à Paris Saint-Germain pour 60 Millions d'Euros 
+48 : Akira Ishikawa de Lazio à NK Olimpija Ljubljana pour 60 Millions d'Euros 
+49 : Karamo Cham de Olympiakos à FK Astana pour 60 Millions d'Euros 
+50 : Santiago Castro de Brentford à Paris Saint-Germain pour 59 Millions d'Euros 
+51 : Aksel Olsen de Bologna à TSG 1899 Hoffenheim pour 58 Millions d'Euros 
+52 : Nima Mousavi de Clermont Foot 63 à SV Werder Bremen pour 57 Millions d'Euros 
+53 : Fabrice Fopa de Inter Milan à Fiorentina pour 56 Millions d'Euros 
+54 : Jamie Gittens de Borussia Dortmund à Brighton & Hove Albion pour 55 Millions d'Euros 
+55 : Lovro Pavlović de Atalanta à FC Barcelona pour 55 Millions d'Euros 
+56 : Nico Paz de Maccabi Tel Aviv FC à Sheffield United pour 54 Millions d'Euros 
+57 : Ronald Araujo de FC Barcelona à AFC Bournemouth pour 53 Millions d'Euros 
+58 : Maghnes Akliouche de Atlético Madrid à Stoke City pour 53 Millions d'Euros 
+59 : Geovany Quenda  de Sporting CP à FC Barcelona pour 52 Millions d'Euros 
+60 : Antonio Muñoz de Wolverhampton Wanderers à FC Barcelona pour 52 Millions d'Euros 
+61 : Mazen Al-Baghdadi de Spezia à AC Horsens pour 52 Millions d'Euros 
+62 : Narek Hakobyan de Juventus à Fiorentina pour 52 Millions d'Euros 
+63 : Lucas Taibo de Sporting CP à Royal Charleroi SC pour 51 Millions d'Euros 
+64 : Lucas Chevalier de Tondela à Spezia pour 51 Millions d'Euros 
+65 : Aleksandar Pavlovic de FC Bayern München à Arsenal pour 51 Millions d'Euros 
+66 : Arda Güller de Real Madrid à Fiorentina pour 51 Millions d'Euros 
+67 : Jack Porter de Arsenal à Southampton pour 51 Millions d'Euros 
+68 : Brian Allen de West Ham United à Puskás Akadémia FC pour 51 Millions d'Euros 
+69 : Marcus Thuram de Inter Milan à Bologna pour 50 Millions d'Euros 
+70 : Nathan Talo de Southampton à BSC Young Boys pour 50 Millions d'Euros 
+71 : Jonah Kusi-Asare de Royal Charleroi SC à SC Freiburg pour 50 Millions d'Euros 
+72 : Jonas Steiner de Millwall FC à Atlético Madrid pour 50 Millions d'Euros 
+73 : Alejandro Grimaldo de Bayer 04 Leverkusen à Crystal Palace pour 49 Millions d'Euros 
+74 : Endrick de Real Madrid à Como pour 49 Millions d'Euros 
+75 : Lucas Chevalier de Spezia à FK Spartak Moscou pour 49 Millions d'Euros 
+76 : Kemal Ibrahimović de TSG 1899 Hoffenheim à Brighton & Hove Albion pour 49 Millions d'Euros 
+77 : Juan Moreno de Rayo Vallecano à Bologna pour 49 Millions d'Euros 
+78 : Alejandro Hernández de Brescia à Rangers FC pour 48 Millions d'Euros 
+79 : Jack Porter de Southampton à Newcastle United pour 48 Millions d'Euros 
+80 : Juan García de Rangers FC à Nottingham Forest pour 48 Millions d'Euros 
+81 : Théophile Schmitt de Brentford à Manchester City pour 48 Millions d'Euros 
+82 : Philipp Weber de Fiorentina à FC Zürich pour 48 Millions d'Euros 
+83 : Geovany Quenda  de FC Barcelona à Olympiakos pour 47 Millions d'Euros 
+84 : Jonah Kusi-Asare de FC Bayern München à Royal Charleroi SC pour 47 Millions d'Euros 
+85 : Florian Wirtz de FC Barcelona à Roma pour 47 Millions d'Euros 
+86 : Liam Delap de Bologna à Wrexham AFC pour 46 Millions d'Euros 
+87 : Endrick de SC Freiburg à Southampton pour 46 Millions d'Euros 
+88 : Loum Tchaouna de Floriana FC à RC Deportivo de la Coruna pour 46 Millions d'Euros 
+89 : Jacques Lefèvre de Rotherham United à FK Astana pour 46 Millions d'Euros 
+90 : Sven Botman de Newcastle United à Crystal Palace pour 45 Millions d'Euros 
+91 : Savinho de Manchester City à Borussia Dortmund pour 45 Millions d'Euros 
+92 : Giuliano Simeone de Atlético Madrid à Inter Milan pour 45 Millions d'Euros 
+93 : Yankuba Minteh de Brighton & Hove Albion à FC Zürich pour 45 Millions d'Euros 
+94 : Pau Cubarsi de FC Barcelona à FC Bayern München pour 44 Millions d'Euros 
+95 : Luis Diaz de Liverpool à Bayer 04 Leverkusen pour 44 Millions d'Euros 
+96 : Michael Ramo de AS Monaco à Spezia pour 44 Millions d'Euros 
+97 : Antonio Cruz de RWDM à Manchester City pour 44 Millions d'Euros 
+98 : Fabian Koch de RCD Mallorca à Paris FC pour 44 Millions d'Euros 
+99 : Saeed Khanlari de Cremonese à Wrexham AFC pour 44 Millions d'Euros 
+100 : Alvaro Carreras de SL Benfica à Paris Saint-Germain pour 43 Millions d'Euros 
+101 : Nico Paz de Como à Maccabi Tel Aviv FC pour 43 Millions d'Euros 
+102 : Leroy Sané de FC Bayern München à Atlético Madrid pour 43 Millions d'Euros 
+103 : Achraf Hakimi de Athletic Club à Villareal CF pour 43 Millions d'Euros 
+104 : Alvaro Garcia de Villareal CF à Spezia pour 43 Millions d'Euros 
+105 : Ali Al-Khalil de AC Horsens à FC Barcelona pour 43 Millions d'Euros 
+106 : Georges David de Wrexham AFC à TSG 1899 Hoffenheim pour 43 Millions d'Euros 
+107 : Luis Sanchez de Sporting CP à Nyíregyháza Spartacus FC pour 43 Millions d'Euros 
+108 : Nicolas Durand de Red Star FC à AC Horsens pour 43 Millions d'Euros 
+109 : Chaka Traoré de AC Milan à AS Monaco pour 42 Millions d'Euros 
+110 : Jürgen Becker de SC Freiburg à Real Valladolid CF pour 42 Millions d'Euros 
+111 : Abdoul Doumbouya de FC Lausanne-Sport à FC Zürich pour 42 Millions d'Euros 
+112 : Uwe Wagner de Cambridge United à FC Zürich pour 42 Millions d'Euros 
+113 : Segun Ibrahim de De Graafschap à CD Leganés pour 42 Millions d'Euros 
+114 : Joseph Abega de AS Monaco à Maccabi Tel Aviv FC pour 41 Millions d'Euros 
+115 : Luis Sánchez de RC Celta à PSV pour 41 Millions d'Euros 
+116 : Rico Lewis de Borussia Dortmund à Leeds United pour 40 Millions d'Euros 
+117 : Darwin Nunez de Liverpool à Sheffield United pour 40 Millions d'Euros 
+118 : Filip Jankowski de Aarhus Gymnastikforening à Paphos FC pour 40 Millions d'Euros 
+119 : Narek Melkonyan de Paphos FC à RCD Mallorca pour 40 Millions d'Euros 
+120 : Matteo Amato de Inter Milan à SC Heerenveen pour 40 Millions d'Euros 
+121 : Henrik Haugen de Spezia à Paris FC pour 40 Millions d'Euros 
+122 : Miguel Gómez de Moreirense FC à De Graafschap pour 40 Millions d'Euros 
+123 : Tino Livramento de Fenerbahçe SK à AS Monaco pour 39 Millions d'Euros 
+124 : Pedro Gonçalves de Sporting CP à Inter Milan pour 39 Millions d'Euros 
+125 : Thanasis Koutras de West Ham United à FK Spartak Moscou pour 39 Millions d'Euros 
+126 : Claudio Echeverri de Ferencváros TC à Como pour 39 Millions d'Euros 
+127 : Iosefo Savou de Burnley à VfB Stuttgart pour 39 Millions d'Euros 
+128 : Paul Lemoine de Aston Villa à Rangers FC pour 39 Millions d'Euros 
+129 : Edward Wright de FC Groningen à SS Juve Stabia pour 39 Millions d'Euros 
+130 : Tobias Neumann de FC Bayern München à Wrexham AFC pour 39 Millions d'Euros 
+131 : Ousmane Diallo de FC Lausanne-Sport à West Bromwich Albion pour 39 Millions d'Euros 
+132 : Nodirbek Rahimov de Borac Čačak à Olympiakos pour 39 Millions d'Euros 
+133 : George Ilenikhena de AS Monaco à Newcastle United pour 38 Millions d'Euros 
+134 : Mark Travers de AFC Bournemouth à Atalanta pour 38 Millions d'Euros 
+135 : Johann Fischer de Borussia Dortmund à Fiorentina pour 38 Millions d'Euros 
+136 : Alvaro Garcia de Spezia à Alanyaspor pour 38 Millions d'Euros 
+137 : Jan Mulder de Inter Milan à Como pour 38 Millions d'Euros 
+138 : Samuel Manoa de Tottenham Hotspur à VfB Stuttgart pour 38 Millions d'Euros 
+139 : Ibrahim Kanaté de RSC Anderlecht à Southampton pour 38 Millions d'Euros 
+140 : Adrián Molina de FC Barcelona à RCD Mallorca pour 38 Millions d'Euros 
+141 : Francisco Lopez de Aarhus Gymnastikforening à Paphos FC pour 38 Millions d'Euros 
+142 : Kees Van Dijk de GD Estoril Praia à Montpellier HSC pour 38 Millions d'Euros 
+143 : Steven Evans de SV Werder Bremen à Bologna pour 38 Millions d'Euros 
+144 : Daniel Harris de Arminia Bielefeld à Nyíregyháza Spartacus FC pour 38 Millions d'Euros 
+145 : Francesco Barbieri de Nyíregyháza Spartacus FC à AEK Larnaca pour 38 Millions d'Euros 
+146 : Ilyas Bencheikh de FK Astana à Cambridge United pour 38 Millions d'Euros 
+147 : Fabian Ruiz de Paris Saint-Germain à Real Madrid pour 37 Millions d'Euros 
+148 : Mohamed Salah de Liverpool à Wolverhampton Wanderers pour 37 Millions d'Euros 
+149 : Simon Adingra de Brighton & Hove Albion à Wrexham AFC pour 37 Millions d'Euros 
+150 : Akira Ishikawa de VfB Stuttgart à Lazio pour 37 Millions d'Euros 
+151 : Niccolò Rizzo de Juventus à FC Bayern München pour 37 Millions d'Euros 
+152 : Elyh Harrison de BSC Young Boys à Brondby IF pour 37 Millions d'Euros 
+153 : Friedrich Weber de Eintracht Frankfurt à NK Olimpija Ljubljana pour 37 Millions d'Euros 
+154 : Jonas Steiner de FK Baranavitchy à Millwall FC pour 37 Millions d'Euros 
+155 : Mohamed Kouyaté de SC Freiburg à Villareal CF pour 37 Millions d'Euros 
+156 : Ali Al-Khalil de AS Monaco à AC Horsens pour 37 Millions d'Euros 
+157 : Fernando Garcia de FC Bayern München à B36 Tórshavn pour 37 Millions d'Euros 
+158 : Faisal Al-Najjar de FC Bayern München à SS Monopoli 1966 pour 37 Millions d'Euros 
+159 : Mathias Schmidt de First Vienna FC 1894 à Atlético Madrid pour 37 Millions d'Euros 
+160 : Amine Adli de Bayer 04 Leverkusen à Newcastle United pour 36 Millions d'Euros 
+161 : Amine Adli de Newcastle United à Lille OSC pour 36 Millions d'Euros 
+162 : David Hancko de Brighton & Hove Albion à Borussia Dortmund pour 36 Millions d'Euros 
+163 : Francisco Jimenez de Paris Saint-Germain à SS Monopoli 1966 pour 36 Millions d'Euros 
+164 : Luis Alonso de RD Celta à SC Freiburg pour 36 Millions d'Euros 
+165 : André Gomes de Arminia Bielefeld à AC Horsens pour 36 Millions d'Euros 
+166 : Johann Schmidt de Nottingham Forest à Exeter City pour 36 Millions d'Euros 
+167 : Bas Mulder de KF Rilindja 1974 à TSG 1899 Hoffenheim pour 36 Millions d'Euros 
+168 : Maximilian Kilman de West Ham United à Celtic pour 35 Millions d'Euros 
+169 : Tyler Adams de RC Strasbourg Alsace à CSKA Moscou pour 35 Millions d'Euros 
+170 : Malo Gusto de AS Saint-Étienne à FK Krasnodar pour 35 Millions d'Euros 
+171 : Riccardo Calafiori de Arsenal à Manchester City pour 35 Millions d'Euros 
+172 : Marcus Rashford de Manchester United à Brighton & Hove Albion pour 35 Millions d'Euros 
+173 : Aron Yaakobishvili de FC Barcelona à Palermo FC pour 35 Millions d'Euros 
+174 : Amr Mohamed de Liverpool à Real Madrid pour 35 Millions d'Euros 
+175 : Naoufel El Hannach de Lazio à AC Horsens pour 35 Millions d'Euros 
+176 : Hüseyin Erdem de Villareal CF à CD Leganés pour 35 Millions d'Euros 
+177 : Erik Smit de Queens Park Rangers à SK Austria Klagenfurt pour 35 Millions d'Euros 
+178 : Mazen Al-Baghdadi de RC Deportivo de la Coruna à Spezia pour 35 Millions d'Euros 
+179 : Kouakou Soumahoro de RC Deportivo de la Coruna à Hannover 96 pour 35 Millions d'Euros 
+180 : Carlos Teixeira de SL Benfica à Viktoria Plzen pour 35 Millions d'Euros 
+181 : Callum Fraser de Paris FC à FK Astana pour 35 Millions d'Euros 
+182 : Evan Ferguson de Brighton & Hove Albion à AS Monaco pour 34 Millions d'Euros 
+183 : Éder Militao de Real Madrid à Valencia CF pour 34 Millions d'Euros 
+184 : David Hancko de Borussia Dortmund à FK Dynamo Moscou pour 34 Millions d'Euros 
+185 : Alexander Moen de Arsenal à Brighton & Hove Albion pour 34 Millions d'Euros 
+186 : Matteo Ricci de Como à Royal Charleroi SC pour 34 Millions d'Euros 
+187 : Achilles Tsakiris de Olympiakos à Spezia pour 34 Millions d'Euros 
+188 : Willem Visser de FC St. Pauli à Arminia Bielefeld pour 34 Millions d'Euros 
+189 : Nnamdi Chukwu de AEK Athènes FC à FC Barcelona pour 34 Millions d'Euros 
+190 : Luis Sanchez de Arsenal à Sporting CP pour 34 Millions d'Euros 
+191 : Uwe Koch de SK Dynamo České Budějovice à Manchester United pour 34 Millions d'Euros 
+192 : Alexander Sorloth de Atlético Madrid à Borussia Dortmund pour 33 Millions d'Euros 
+193 : Kai Havertz de Arsenal à FC Porto pour 33 Millions d'Euros 
+194 : Lucas Chevalier de Lille OSC à VfB Stuttgart pour 33 Millions d'Euros 
+195 : Joao Rego de VfL Bochum 1848 à Atlético Madrid pour 33 Millions d'Euros 
+196 : Lucas Chevalier de VfB Stuttgart à Tondela pour 33 Millions d'Euros 
+197 : Pierre Bolchini de Como à Sheffield United pour 33 Millions d'Euros 
+198 : Samuel Atangana de Konyaspor à Brondby IF pour 33 Millions d'Euros 
+199 : Nunzio Engwanda de AC Milan à Wrexham AFC pour 33 Millions d'Euros 
+200 : Fernando Fernandez de Atlético Madrid à FK Spartak Moscou pour 33 Millions d'Euros 
+201 : Kacper Mazur de Senglea Athletic à Brighton & Hove Albion pour 33 Millions d'Euros 
+202 : Adam Zeman de 1. FC Kaiserslautern à RC Deportivo de la Coruna pour 33 Millions d'Euros 
+203 : Christophe Lemoine de Rangers FC à AEK Larnaca pour 33 Millions d'Euros 
+204 : Ahmed Hafez de Fiorentina à 1. FC Sarrebruck pour 33 Millions d'Euros 
+205 : Ahmad Al-Debei de Levanger FK à RB Leipzig pour 33 Millions d'Euros 
+206 : Armand Gnangoran de FC Metz à Roma pour 33 Millions d'Euros 
+207 : Stefan Weber de Estrela da Amadora à Puskás Akadémia FC pour 33 Millions d'Euros 
+208 : Christopher Wilson de Progrès Niederkorn à Olympiakos pour 33 Millions d'Euros 
+209 : Yann Sturm de Fenerbahçe SK à Liverpool pour 32 Millions d'Euros 
+210 : Yusuf Demir de Galatasaray SK à PSV pour 32 Millions d'Euros 
+211 : Stefan Drljaca de VfB Stuttgart à FK Krasnodar pour 32 Millions d'Euros 
+212 : Sion Evans de Nottingham Forest à Fiorentina pour 32 Millions d'Euros 
+213 : Gbenga Balogun de Paris Saint-Germain à Royal Charleroi SC pour 32 Millions d'Euros 
+214 : Nasser Al-Khater de Frosinone à Rangers FC pour 32 Millions d'Euros 
+215 : Abdoul Doumbouya de FK Spartak Moscou à FC Lausanne-Sport pour 32 Millions d'Euros 
+216 : Mahana Vairaaroa de Bodrumspor à Aarhus Gymnastikforening pour 32 Millions d'Euros 
+217 : Christophe Lemoine de Pro Vercelli 1892 à Rangers FC pour 32 Millions d'Euros 
+218 : Finlay Stewart de SS Juve Stabia à RSC Anderlecht pour 32 Millions d'Euros 
+219 : Juan García de FC Bayern München à Rangers FC pour 32 Millions d'Euros 
+220 : José Almeida de Cosenza à 1. FC Kaiserslautern pour 32 Millions d'Euros 
+221 : Alessio Marcaccini de Millwall FC à VfB Stuttgart pour 32 Millions d'Euros 
+222 : Raffaele Romano de Juventus à Manchester United pour 32 Millions d'Euros 
+223 : Francesco Barbieri de RC Celta à Nyíregyháza Spartacus FC pour 32 Millions d'Euros 
+224 : Burak Çetin de Stal Rzeszów à SC Heerenveen pour 32 Millions d'Euros 
+225 : Miguel Ferreira de FC Kudrivka à Lillestrom SK pour 32 Millions d'Euros 
+226 : Alvaro Gomez de Jagiellonia Bialystok à Lazio pour 32 Millions d'Euros 
+227 : Gregor Kobel de Borussia Dortmund à Everton pour 31 Millions d'Euros 
+228 : Alphonso Davies de Eintracht Frankfurt à RB Leipzig pour 31 Millions d'Euros 
+229 : Joao Rego de SL Benfica à VfL Bochum 1848 pour 31 Millions d'Euros 
+230 : Bruno Silva de Maccabi Herzliya à SC Freiburg pour 31 Millions d'Euros 
+231 : Jules Koundé de FC Barcelona à Juventus pour 31 Millions d'Euros 
+232 : Wojciech Dąbrowski de West Ham United à Real Madrid pour 31 Millions d'Euros 
+233 : Alessio Marcaccini de Manchester United à Millwall FC pour 31 Millions d'Euros 
+234 : Uwe Schröder de Chelsea à Mjøndalen IF Fotball pour 31 Millions d'Euros 
+235 : Ahmed Hafez de SK Beveren à Fiorentina pour 31 Millions d'Euros 
+236 : Liam Williams de Juventus à Wrexham AFC pour 31 Millions d'Euros 
+237 : Davinson Sanchez de Galatasaray SK à Slavia Prague pour 30 Millions d'Euros 
+238 : Gino Infantino de Real Betis Balompié à Crystal Palace pour 30 Millions d'Euros 
+239 : Arthur Theate de Eintracht Frankfurt à Manchester City pour 30 Millions d'Euros 
+240 : Lucas Beraldo de Paris Saint-Germain à AC Milan pour 30 Millions d'Euros 
+241 : Arthur Vermeeren de Atlético Madrid à VfB Stuttgart pour 30 Millions d'Euros 
+242 : Jack Henry-Francis de Arsenal à Tondela pour 30 Millions d'Euros 
+243 : Will Murdock de Manchester United à Dynamo Kyiv pour 30 Millions d'Euros 
+244 : Eduardo González de Olympiakos à Spezia pour 30 Millions d'Euros 
+245 : Asesela Savou de Arsenal à Atlético Madrid pour 30 Millions d'Euros 
+246 : Jonas Kunz de Bayer 04 Leverkusen à TSG 1899 Hoffenheim pour 30 Millions d'Euros 
+247 : Luis López de Millwall FC à Aarhus Gymnastikforening pour 30 Millions d'Euros 
+248 : Granit Sadiku de RCD Mallorca à Nyíregyháza Spartacus FC pour 30 Millions d'Euros 
+249 : Hüseyin Erdem de FC Minsk-2 à Villareal CF pour 30 Millions d'Euros 
+250 : Christopher Thompson de Chelsea à FC St. Pauli pour 30 Millions d'Euros 
+251 : Salvatore Russo de SC Preussen Münster à Olympiakos pour 30 Millions d'Euros 
+252 : Ziad Al-Rimawi de Barakaldo CF à Mjøndalen IF Fotball pour 30 Millions d'Euros 
+253 : Facundo Martínez de Manchester United à Olympique de Marseille pour 30 Millions d'Euros 
+254 : Roberto Marino de Akrítas Chlórakas à Énosis Néon Paralímni pour 30 Millions d'Euros 
+255 : Alejandro Navarro de CD Nacional à Stoke City pour 30 Millions d'Euros 
+256 : Ahmed Al Suwaidi de Hapoël Ramat Gan à Sporting CP pour 30 Millions d'Euros 
+257 : Mohsen Al Suwaidi de RCD Mallorca à RSC Anderlecht pour 30 Millions d'Euros 
+258 : Saïd Hajji de Lincoln City à RCD Mallorca pour 30 Millions d'Euros 
+259 : Femi Okechukwu de Pro Vercelli 1892 à FC Winterthur pour 30 Millions d'Euros 
+260 : Jose Perez de Bologna à RC Deportivo de la Coruna pour 30 Millions d'Euros 
+261 : Charles De Ketelaere de Atalanta à Galatasaray SK pour 29 Millions d'Euros 
+262 : Loïs Openda de RB Leipzig à FC Twente pour 29 Millions d'Euros 
+263 : Fernando Gutierrez de Villareal CF à Ipswich Town pour 29 Millions d'Euros 
+264 : Toby Collyer de Manchester United à BSC Young Boys pour 29 Millions d'Euros 
+265 : Xavi Simons de RB Leipzig à Lazio pour 29 Millions d'Euros 
+266 : Nathan De Cat de Zvijezda Gradačac à KAA Gent pour 29 Millions d'Euros 
+267 : Luis Sánchez de PSV à Millwall FC pour 29 Millions d'Euros 
+268 : Claude Schmitt de Bayer 04 Leverkusen à Radnik Bijeljina pour 29 Millions d'Euros 
+269 : Pablo Fernandez de CA Osasuna à Ferencváros TC pour 29 Millions d'Euros 
+270 : Youssef Hammadi de Feyenoord à Puskás Akadémia FC pour 29 Millions d'Euros 
+271 : Michael Harris de Metalist 1925 Kharkiv à FC Lausanne-Sport pour 29 Millions d'Euros 
+272 : Ahmed Al Farsi de Aarhus Gymnastikforening à FC Sochaux-Montbéliard pour 29 Millions d'Euros 
+273 : Christopher White de RCD Mallorca à West Bromwich Albion pour 29 Millions d'Euros 
+274 : Francisco Jesus de FC Barcelona à Énosis Néon Paralímni pour 29 Millions d'Euros 
+275 : Tyler Adams de AFC Bournemouth à RC Strasbourg Alsace pour 28 Millions d'Euros 
+276 : Francis Ramo de Galatasaray SK à Real Betis Balompié pour 28 Millions d'Euros 
+277 : Oliwier Zych de Aston Villa à Real Sociedad pour 28 Millions d'Euros 
+278 : Raúl Martínez de Galatasaray SK à Real Sociedad pour 28 Millions d'Euros 
+279 : Dayot Upamecano de FC Bayern München à Lyngby Boldklub pour 28 Millions d'Euros 
+280 : Furkan Koçak de FK Panevėžys B à Galatasaray SK pour 28 Millions d'Euros 
+281 : Carlos Hernández de Fenerbahçe SK à Lille OSC pour 28 Millions d'Euros 
+282 : Ahmad Mohammadi de Paris Saint-Germain à Rangers FC pour 28 Millions d'Euros 
+283 : Marc Casado de Crystal Palace à Newcastle United pour 28 Millions d'Euros 
+284 : Christos Alexiou de Inter Milan à FK Dynamo Moscou pour 28 Millions d'Euros 
+285 : Alexi Koum de Olympique de Marseille à SS Juve Stabia pour 28 Millions d'Euros 
+286 : Nnamdi Chukwu de FK Krasnodar à AEK Athènes FC pour 28 Millions d'Euros 
+287 : Angus Stewart de AS Saint-Étienne à FC Stade Nyonnais pour 28 Millions d'Euros 
+288 : Liam Fischer de BSC Young Boys à Villareal CF pour 28 Millions d'Euros 
+289 : Joao Neves de Paris Saint-Germain à Borussia Mönchengladbach pour 28 Millions d'Euros 
+290 : Angus Stewart de FC Stade Nyonnais à Manchester City pour 28 Millions d'Euros 
+291 : Ali Khalfallah de RWDM à AEK Larnaca pour 28 Millions d'Euros 
+292 : Anas El Yousfi de Slavia Prague à 1. FC Sarrebruck pour 28 Millions d'Euros 
+293 : Vincenzo De Luca de Vorskla Poltava à AEK Larnaca pour 28 Millions d'Euros 
+294 : Mark Martin de AS Nancy Lorraine à FK Astana pour 28 Millions d'Euros 
+295 : Jakub Polák de FK Dynamo Moscou à Cultural y Deportiva Leonesa pour 28 Millions d'Euros 
+296 : Jeroen De Vries de Taranto FC 1927 à TSG 1899 Hoffenheim pour 28 Millions d'Euros 
+297 : Frank Anguissa de Napoli à Villareal CF pour 27 Millions d'Euros 
+298 : Eliesse Ben Seghir de AS Monaco à Girona FC pour 27 Millions d'Euros 
+299 : Christos Koutras de Grazer AK 1902 à VfL Bochum 1848 pour 27 Millions d'Euros 
+300 : Ali Turap Bülbül de Galatasaray SK à AC Milan pour 27 Millions d'Euros 
+301 : Ramin Farhadi de CFR Cluj à Sheffield United pour 27 Millions d'Euros 
+302 : Jacques Moreau de Tartu JK Welco Elekter à Palermo FC pour 27 Millions d'Euros 
+303 : Takashi Hayashi de Liverpool à FC Twente pour 27 Millions d'Euros 
+304 : Magdy Samir de Palermo FC à PSV pour 27 Millions d'Euros 
+305 : Tobias Karlsen de AS Monaco à Kilmarnock pour 27 Millions d'Euros 
+306 : Anthony Pavlesic de FC Bayern München à Juventus pour 27 Millions d'Euros 
+307 : Luca Novodomsky de FC Bayern München à 1. FC Union Berlin pour 27 Millions d'Euros 
+308 : Francisco Silva de Zulte Waregem à Dinamo Zagreb pour 27 Millions d'Euros 
+309 : Uwe Schröder de Lazio à Chelsea pour 27 Millions d'Euros 
+310 : Maximilian Eder de Galatasaray SK à Mjøndalen IF Fotball pour 27 Millions d'Euros 
+311 : Ludwig Wagner de Coventry City à RC Deportivo de la Coruna pour 27 Millions d'Euros 
+312 : Felipe Gómez de RC Deportivo de la Coruna à Bologna pour 27 Millions d'Euros 
+313 : Kees Mulder de 1. FC Sarrebruck à AS Nancy Lorraine pour 27 Millions d'Euros 
+314 : Mahana Vairaaroa de Paris Saint-Germain à Bodrumspor pour 26 Millions d'Euros 
+315 : Federico Dimarco de Inter Milan à AS Monaco pour 26 Millions d'Euros 
+316 : Matthias Braun de FC Bayern München à SV Werder Bremen pour 26 Millions d'Euros 
+317 : Werner Schneider de Samgurali Tskhaltoubo à Cittadella pour 26 Millions d'Euros 
+318 : Dennis Seimen de VfB Stuttgart à RWDM pour 26 Millions d'Euros 
+319 : Jorge Oliveira de PSV à AS Monaco pour 26 Millions d'Euros 
+320 : Can Uzun de Eintracht Frankfurt à FK Spartak Moscou pour 26 Millions d'Euros 
+321 : Malthe Andersen de Fiorentina à NK Olimpija Ljubljana pour 26 Millions d'Euros 
+322 : Matthias Zimmermann de Atlético Madrid à FC Zürich pour 26 Millions d'Euros 
+323 : Cheick Dembélé de Alanyaspor à Moreirense FC pour 26 Millions d'Euros 
+324 : Amin Al-Bashir de Manchester City à SC Heerenveen pour 26 Millions d'Euros 
+325 : Diego Lopez de Alanyaspor à FK Astana pour 26 Millions d'Euros 
+326 : Gervais Koné de Paide Linnameeskond à AC Horsens pour 26 Millions d'Euros 
+327 : José Costa de B 93 Copenhague à Brighton & Hove Albion pour 26 Millions d'Euros 
+328 : Ahmed Al-Rashid de Kongsvinger IL Toppfotball à Hapoël Beer-Sheva pour 26 Millions d'Euros 
+329 : Ludwig Braun de Real Madrid à FK Spartak Moscou pour 26 Millions d'Euros 
+330 : Zlatan Avdić de FC Bayern München à FC Zürich pour 26 Millions d'Euros 
+331 : Leo Jones de Istanbulspor à Royal Antwerp FC pour 26 Millions d'Euros 
+332 : Fran Gonzalez de Silkeborg IF à Arsenal pour 26 Millions d'Euros 

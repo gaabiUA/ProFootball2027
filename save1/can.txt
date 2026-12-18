@@ -1,0 +1,6 @@
+1 : Gambie : 2 (1 Coupes du Monde + 1 Coupe d'Afrique des Nations ) 
+2 : Égypte : 1 (0 Coupes du Monde + 1 Coupe d'Afrique des Nations ) 
+3 : Maroc : 1 (0 Coupes du Monde + 1 Coupe d'Afrique des Nations ) 
+4 : Nigeria : 1 (0 Coupes du Monde + 1 Coupe d'Afrique des Nations ) 
+5 : Sénégal : 1 (0 Coupes du Monde + 1 Coupe d'Afrique des Nations ) 
+6 : Guinée : 1 (0 Coupes du Monde + 1 Coupe d'Afrique des Nations ) 

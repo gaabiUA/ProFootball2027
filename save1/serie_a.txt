@@ -1,0 +1,8 @@
+1 : Lazio : 11 (0 Champions League + 1 Europa League + 1 Europa Conference League + 5 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+2 : Juventus : 8 (0 Champions League + 0 Europa League + 0 Europa Conference League + 4 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales 
+3 : Atalanta : 6 (0 Champions League + 1 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+4 : Fiorentina : 14 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 5 Super Coupes Nationales 
+5 : Spezia : 5 (0 Champions League + 0 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+6 : Bologna : 6 (0 Champions League + 1 Europa League + 1 Europa Conference League + 2 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales 
+7 : Como : 7 (0 Champions League + 0 Europa League + 0 Europa Conference League + 2 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales 
+8 : Inter Milan : 10 (0 Champions League + 0 Europa League + 1 Europa Conference League + 1 Championnats + 4 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales 

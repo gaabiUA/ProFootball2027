@@ -1,0 +1,144 @@
+1 : Kylian Mbappe, le Buteur Français(['Real Madrid', 'FC Bayern München', 'Liverpool', 'Retraite']), Stats carrière : 
+ - 1 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Soulier d'Or Mondiale, 1 UEFA Man of the Year, 
+ - Stats : 305 Buts, 77 Passes Décisives, 12 Cartons Jaunes, 3 Cartons Rouges 
+ - 65 Millions d'Euro au moment de sa Retraite 
+ - Prime : 211 Millions d'Euro à 29 ans au FC Bayern München 
+ - Trophées : 25 (1 Coupes du Monde + 6 Champions League + 0 Euro + 2 Nations Leagues + 0 Europa League + 0 Europa Conference League + 6 Championnats + 4 Coupes Nationales + 4 UEFA Super Cup + 2 Super Coupes Nationales ) 
+2 : João Pedro, le Buteur Brésilien(['Brighton & Hove Albion', 'SC Freiburg', 'Sheffield United', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 273 Buts, 77 Passes Décisives, 26 Cartons Jaunes, 18 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 103 Millions d'Euro à 29 ans au SC Freiburg 
+ - Trophées : 13 (0 Coupes du Monde + 1 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 4 Championnats + 2 Coupes Nationales + 1 UEFA Super Cup + 5 Super Coupes Nationales ) 
+3 : Francisco Gonzalez, le Buteur Espagnol(['Grenoble Foot 38', 'Moreirense FC', 'Atlético Madrid', 'VfB Stuttgart']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 217 Buts, 63 Passes Décisives, 25 Cartons Jaunes, 5 Cartons Rouges 
+ - 23 Millions d'Euro à 34 
+ - Prime : 79 Millions d'Euro à 29 ans au VfB Stuttgart 
+ - Trophées : 11 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 4 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales ) 
+4 : Edward Thomas, le Buteur Anglais(['Wrexham AFC', 'FK Dynamo Moscou', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 182 Buts, 43 Passes Décisives, 33 Cartons Jaunes, 8 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 79 Millions d'Euro à 28 ans au FK Dynamo Moscou 
+ - Trophées : 12 (0 Coupes du Monde + 0 Champions League + 0 Euro + 1 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 6 Coupes Nationales + 0 UEFA Super Cup + 4 Super Coupes Nationales ) 
+5 : Nicolas Jackson, le Buteur Sénégalais(['Chelsea', 'Inter Milan', 'Birmingham City ', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 184 Buts, 42 Passes Décisives, 37 Cartons Jaunes, 14 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 72 Millions d'Euro à 29 ans au Chelsea 
+ - Trophées : 1 (0 Coupes du Monde + 0 Champions League + 1 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+6 : Cucho Hernández, le Buteur Colombien(['Real Betis Balompié', 'Grazer AK 1902', 'Borussia Dortmund', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 299 Buts, 68 Passes Décisives, 24 Cartons Jaunes, 12 Cartons Rouges 
+ - 3 Millions d'Euro au moment de sa Retraite 
+ - Prime : 60 Millions d'Euro à 28 ans au Real Betis Balompié 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Copa America + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+7 : Mateo Retegui, le Buteur Italien(['Atalanta', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 185 Buts, 43 Passes Décisives, 17 Cartons Jaunes, 7 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 55 Millions d'Euro à 30 ans au Atalanta 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 3 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+8 : Matteo Spinacce, le Buteur Italien(['Inter Milan', 'FK Austria Wien', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 236 Buts, 61 Passes Décisives, 34 Cartons Jaunes, 18 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 49 Millions d'Euro à 32 ans au FK Austria Wien 
+ - Trophées : 16 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 11 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+9 : Elye Wahi, le Buteur Français(['Eintracht Frankfurt', 'Paphos FC', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 213 Buts, 52 Passes Décisives, 39 Cartons Jaunes, 15 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 46 Millions d'Euro à 29 ans au Paphos FC 
+ - Trophées : 16 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 12 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+10 : Adam Zeman, le Buteur Tchèque(['1. FC Kaiserslautern', 'RC Deportivo de la Coruna', 'Paphos FC']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 118 Buts, 27 Passes Décisives, 14 Cartons Jaunes, 6 Cartons Rouges 
+ - 1 Millions d'Euro à 31 
+ - Prime : 41 Millions d'Euro à 26 ans au RC Deportivo de la Coruna 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+11 : Enes Kaya, le Buteur Turque(['AFC Bournemouth', 'Palermo FC', 'AF Elbasani']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 142 Buts, 36 Passes Décisives, 22 Cartons Jaunes, 14 Cartons Rouges 
+ - 1 Millions d'Euro à 32 
+ - Prime : 40 Millions d'Euro à 22 ans au AFC Bournemouth 
+ - Trophées : 1 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+12 : Soufiane Bouaziz, le Buteur Marocain(['Olympiakos', 'Le Havre AC']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 1 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 1 Balon D'Or Africain 
+ - Stats : 200 Buts, 48 Passes Décisives, 46 Cartons Jaunes, 22 Cartons Rouges 
+ - 1 Millions d'Euro à 35 
+ - Prime : 38 Millions d'Euro à 23 ans au Olympiakos 
+ - Trophées : 10 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 8 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+13 : Alioune Kane, le Buteur Sénégalais(['Birmingham City ', 'Libre', 'Anórthosis Famagouste']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 106 Buts, 27 Passes Décisives, 8 Cartons Jaunes, 9 Cartons Rouges 
+ - 36 Millions d'Euro à 27 
+ - Prime : 36 Millions d'Euro à 27 ans au Anórthosis Famagouste 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+14 : Etta Eyong, le Buteur Camerounais(['Villareal CF', 'NK Olimpija Ljubljana', 'Halmstads BK', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 179 Buts, 35 Passes Décisives, 48 Cartons Jaunes, 12 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 36 Millions d'Euro à 29 ans au NK Olimpija Ljubljana 
+ - Trophées : 13 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 2 Europa League + 1 Europa Conference League + 9 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+15 : Enzo Molebe, le Buteur Français(['Olympique Lyonnais', 'Aarhus Gymnastikforening', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 270 Buts, 61 Passes Décisives, 52 Cartons Jaunes, 27 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 34 Millions d'Euro à 27 ans au Olympique Lyonnais 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 1 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+16 : Femi Okechukwu, le Buteur Nigérian(['Bodrumspor', 'Pro Vercelli 1892', 'FC Winterthur']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 140 Buts, 43 Passes Décisives, 24 Cartons Jaunes, 9 Cartons Rouges 
+ - 33 Millions d'Euro à 29 
+ - Prime : 33 Millions d'Euro à 29 ans au FC Winterthur 
+ - Trophées : 1 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+17 : Amine Gouiri, le Buteur Algérien(['Olympique de Marseille', 'OGC Nice', 'RCD Mallorca', 'GOŠK Gabela', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 122 Buts, 30 Passes Décisives, 28 Cartons Jaunes, 7 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 28 Millions d'Euro à 26 ans au OGC Nice 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+18 : Kyle Murray, le Milieux Écossais(['LR Vicence', 'Kuopion Palloseura', 'Étoile Carouge FC', 'Bologna']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 28 Buts, 31 Passes Décisives, 391 Passes Clés, 43 Cartons Jaunes, 12 Cartons Rouges 
+ - 1 Millions d'Euro à 33 
+ - Prime : 25 Millions d'Euro à 28 ans au Étoile Carouge FC 
+ - Trophées : 4 (0 Coupes du Monde + 0 Champions League + 0 Euro + 2 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+19 : Hervé Zoungrana, le Buteur Ivoirien(['1. FC Union Berlin', 'FC Bayern München']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 0 Balon D'Or Africain 
+ - Stats : 137 Buts, 30 Passes Décisives, 22 Cartons Jaunes, 9 Cartons Rouges 
+ - 1 Millions d'Euro à 32 
+ - Prime : 24 Millions d'Euro à 19 ans au 1. FC Union Berlin 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Coupe d'Afrique des Nations + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+20 : Paul Coenen, le Buteur Belge(['Napoli', 'De Graafschap', 'Suspendu', 'CSKA 1948 Sofia', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 171 Buts, 45 Passes Décisives, 32 Cartons Jaunes, 12 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 23 Millions d'Euro à 29 ans au De Graafschap 
+ - Trophées : 9 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 1 Europa Conference League + 3 Championnats + 2 Coupes Nationales + 0 UEFA Super Cup + 3 Super Coupes Nationales ) 
+21 : Laurent Schmitt, le Buteur Français(['Bologna']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 124 Buts, 29 Passes Décisives, 31 Cartons Jaunes, 11 Cartons Rouges 
+ - 1 Millions d'Euro à 31 
+ - Prime : 21 Millions d'Euro à 23 ans au Bologna 
+ - Trophées : 3 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 1 Coupes Nationales + 0 UEFA Super Cup + 1 Super Coupes Nationales ) 
+22 : Kyle Murray, le Buteur Écossais(['Newcastle United', 'AC Milan']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 110 Buts, 21 Passes Décisives, 22 Cartons Jaunes, 5 Cartons Rouges 
+ - 17 Millions d'Euro à 27 
+ - Prime : 19 Millions d'Euro à 25 ans au AC Milan 
+ - Trophées : 2 (0 Coupes du Monde + 0 Champions League + 0 Euro + 2 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
+23 : Gabriel Silva, le Buteur Portugais(['Sporting CP', 'Deportivo Alavés', 'Suspendu', 'SK Rapid', 'Rakow Czestochowa', 'FK Lyn', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 163 Buts, 43 Passes Décisives, 34 Cartons Jaunes, 14 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 13 Millions d'Euro à 35 ans au FK Lyn 
+ - Trophées : 6 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 1 Championnats + 3 Coupes Nationales + 0 UEFA Super Cup + 2 Super Coupes Nationales ) 
+24 : Marcos Fernández, le Buteur Espagnol(['Real Betis Balompié', 'Retraite']), Stats carrière : 
+ - 0 Balon D'Or, 0 Golden Boy, 0 Team Of The Year, 1 Soulier d'Or Mondiale, 0 UEFA Man of the Year, 
+ - Stats : 165 Buts, 36 Passes Décisives, 30 Cartons Jaunes, 8 Cartons Rouges 
+ - 1 Millions d'Euro au moment de sa Retraite 
+ - Prime : 13 Millions d'Euro à 32 ans au Real Betis Balompié 
+ - Trophées : 0 (0 Coupes du Monde + 0 Champions League + 0 Euro + 0 Nations Leagues + 0 Europa League + 0 Europa Conference League + 0 Championnats + 0 Coupes Nationales + 0 UEFA Super Cup + 0 Super Coupes Nationales ) 
